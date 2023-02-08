@@ -15,10 +15,7 @@
 ## Informace k semestrální práci
 - [Project Assignment](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Project-Assignment)
 - [Project Assignment Status](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Project-Assignment-Status)
+- termíny objahob viz InSIS
 
 ## Cvičení
 - viz menu vpravo https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki
-
-## Semestrální práce
-- zadání viz [Project assignment](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Project-Assignment) a [Project Assignment Status](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Project-Assignment-Status)
-- termíny objahob viz InSIS
