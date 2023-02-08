@@ -35,11 +35,11 @@
 - ...
 
 ## Doporučená herní témata:
-- ~~**Lodě** online - **toto téma nebude akceptováno**~~
 - **Šachy, Go, Xiangqi, Shogi** online
 - **Poker** online
 - **Sudoku** online
 - **Monopoly** online
+- ~~**Lodě** online~~ - **toto téma nebude akceptováno**
 
 ## Doporučená "techničtější" témata
 - **Bezpečnostní analýza** - kryptoanalýza, šifrování, hašhování, bezpečnostní útoky, ...
@@ -74,7 +74,7 @@
 - Frontend: HTML5, CSS3, JavaScript
 - Jazyk na backendu: PHP 7/8
 - Databáze: MySQL
-- Backend v PHP musí být napsaný s použitím OOP přístupu, kde to dává smysl, nelze psát tzv. [špagetový kód](https://cs.wikipedia.org/wiki/%C5%A0pagetov%C3%BD_k%C3%B3d)
+- Backend v PHP musí být napsaný s použitím OOP přístupu, kde to dává smysl, nelze psát všechno jako tzv. [špagetový kód](https://cs.wikipedia.org/wiki/%C5%A0pagetov%C3%BD_k%C3%B3d)
 - Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
 - Lze používat frameworky, nástroje a knihovny jako Laravel, Netter, CodeIgniter, Symphony, Zend, ... (např. ke tvorbě REST API, routování, ...)
 - Vhodná implementace návrhového vzoru např. MVC

@@ -47,7 +47,7 @@ WHERE Email = 'nathan@drake.net';
 DELETE FROM Users WHERE Email = 'nathan@drake.net';
 ```
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - Vytvořte strukturu tříd a rozhraní pro práci s databázovým souborem. Struktura bude umožňovat operace jako čtení, zápis, změna a odstranění záznamů z souborů (příště už budeme pracovat s databází).
 
 ## Postup

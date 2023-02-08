@@ -101,7 +101,7 @@ INSERT INTO `cv06_categories` (`category_id`, `name`) VALUES
 - Přepoužitelnost
 - Snadné zacházení s chybami
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - Vytvořte domovskou stránku pro e-shop, kde budou zobrazeny seznam kategorií, produkty a slider pro akční produkty podle dat v databázi.
 
 ## Návod

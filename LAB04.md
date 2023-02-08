@@ -22,7 +22,7 @@ Možná stihneme
 - opakování SQL
 
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - Naimplementujte registraci uživatele s následujícími funkcionalitami:
   - Validace vstupů, čištění a upozorňování na chybné vstupy
   - Kontrola již existujího uživatele v souboru `users.db` podle e-mailu (nesmí být tedy stejný e-mail dvakrát)

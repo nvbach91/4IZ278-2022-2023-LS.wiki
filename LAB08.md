@@ -16,7 +16,7 @@
   - konstanty formátů datumu
   - https://www.w3schools.com/php/php_ref_date.asp
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě.
 - Při ukládání uživatele z registrace defaultně přidejte stupeň oprávnění 1 (běžný uživatel)
 - Zaregistrujte se několik krát a ručně v phpMyAdmin u jednoho z nich změňte stupeň oprávnění (`privilege`) na 2 (manažer) a u jednoho dalšího nastavte hodnotu 3 (administrátor)

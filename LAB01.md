@@ -4,6 +4,7 @@
 
 ## Náplň cvičení
 - rychlé opakování `HTML + CSS + JS`
+- principy webových aplikací
 - vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-eso.vse.cz)
@@ -25,8 +26,8 @@
 - KONSTANTY
 
 
-## Bodovaná samostatná práce na cvičení (i doma)
-- Vytvořte složku `cv01` a otevřete ji v IDE 
+## Bodovaná samostatná práce
+- Vytvořte složku `cv01` a otevřete ji v IDE
 - Zde vytvořte prázdný soubor `index.php`
 - Do souboru `index.php` vložte základní HTML5 kostru
 - Napište osobní či firemní vizitku v HTML a nastylujte ji (viz např. [zde](https://www.google.com/search?tbm=isch&q=business+card)). Vizitka bude obsahovat následující informace:
@@ -45,6 +46,7 @@
   - Webová stránka
   - Zda jste dostupný k pracovním nabídkám
 - **Zparametrizujte svou vizitku podle výše uvedených informací pomocí proměnných v PHP**.
+- Hodnoty těchto proměnných vypište na jejich určené místo v HTML
 - Složku `cv01` nahrajte na server `eso.vse.cz`. Vaše vizitka by pak měla být dostupná na adrese `https://eso.vse.cz/~xname/cv01/`.
 - Příklad řešení: 
   - https://eso.vse.cz/~nguv03/cv01/

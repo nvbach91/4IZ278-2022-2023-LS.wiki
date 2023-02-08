@@ -1,9 +1,9 @@
 ## Konzultační hodiny
-- viz [https://insis.vse.cz/auth/lide/clovek.pl?id=115569](https://insis.vse.cz/auth/lide/clovek.pl?id=115569) 
+- viz InSIS
 
 ## Docházka
 - Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálky
-- https://dev.itake.cz/attendance/#fedcba
+- Stav bodů za semestr: https://dev.itake.cz/attendance/#fedcba
 
 ## Ukázkové kódy
 - Ukázkové kódy z hodiny najdete v záložce Code > `/www/nguv03/`
@@ -11,17 +11,13 @@
 ## Otázky a odpovědi na GitHub Issues
 - https://github.com/nvbach91/4IZ278-2022-2023-LS/issues
 - Slouží jako Q&A s informacemi a dotazy ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání + Google search, případně si zakládejte nový Issue (vlákno).
-- Pravidla:
-  - Jasně naformulovat otázky.
-  - Snažte se otázky formulovat konkrétně s příkladem. Nedávejte tam celou semestrálku.
-  - Lze použít např. https://jsfiddle.net/ nebo https://codepen.io/ pro sdílení kódu, nebo naformátovat přímo v textu Issue (zabalit do 3x zpětných apostrofů).
-  - V případě, že jste s odpovědí spokojeni, Issue uzavřete.
 
 ## Obsah předmětu + samostudium
-- stránky cvičení, které najdete v menu na pravé straně (LAB01, LAB02, ...)
+- stránky cvičení, které najdete v menu napravo (LAB01, LAB02, ...)
 - https://4iz278.github.io
 - https://4iz278.github.io/prednasky
 - https://4iz278.github.io/cviceni
+- Full PHP 8 course https://www.youtube.com/playlist?list=PLr3d3QYzkw2xabQRUpcZ_IBk9W50M9pe-
 - PHP Front to Back Series https://www.youtube.com/playlist?list=PLillGF-Rfqbap2IB6ZS4BBBcYPagAjpjn
 - PHP OOP Tutorial https://youtu.be/dQxuYRNbL_M
 - PHP PDO Tutorial https://www.youtube.com/watch?v=kEW6f7Pilc4
@@ -32,8 +28,26 @@
 ## Požadavky předmětu
 - Hodnocení: max. 100 bodů, min. 60 bodů, standardní bodová škála
 - 10b za domácí úkoly, aktivita na cvičeních
-- 50b (min. 25b) za semestrální projekt - webová aplikace v PHP + MySQL + HTML + CSS + JS, viz [zadání](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Project-Assignment)
+- 50b (min. 25b) za semestrální projekt - webová aplikace v PHP + MySQL (+HTML, CSS, JS), viz [zadání](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Project-Assignment)
 - 40b (min. 20b) za závěrečný test
 
+## Prerekvizity předmětu
+- HTML, CSS, JS
+- Základy programování (např. v Javě, C++, JavaScript)
 
-
+## Hodiny cvičení
+| Datum      | Cvičení       |
+|------------|---------------|
+| 17.02.2023 | LAB01 + LAB02 |
+| 24.02.2023 | LAB03         |
+| 03.03.2023 | LAB04         |
+| 10.03.2023 | LAB05         |
+| 17.03.2023 | LAB06         |
+| 24.03.2023 | LAB07         |
+| 31.03.2023 | LAB08         |
+| 07.04.2023 | Velikonoce    |
+| 14.04.2023 | LAB09         |
+| 21.04.2023 | LAB10         |
+| 28.04.2023 | LAB11         |
+| 05.05.2023 | LAB12         |
+| 12.05.2023 | LAB13         |

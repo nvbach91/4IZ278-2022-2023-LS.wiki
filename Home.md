@@ -5,7 +5,7 @@
 
 ## Návody
 - [Development tools](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
-- [eso.vse.cz](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-eso.vse.cz)
+- [Návod eso.vse.cz](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-eso.vse.cz)
 - [Nahrávání úkolů na GitHub přes Pull Request](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 <!---
 - [How to Git the princess](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Git-the-princess)

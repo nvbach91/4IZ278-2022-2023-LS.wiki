@@ -16,7 +16,7 @@ $statement = $pdo->query($sql);
 - Cookies
 - Session
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - Vytvořte e-shop s následujícími funkcionalitami (zatím bez rozlišení role uživatele):
   - Uživatelská část
     - Výpis zboží z databáze v počtu max. 5 na 1 stránce se stránkováním.

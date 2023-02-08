@@ -4,8 +4,7 @@
   - `XNAME` nahraďte svým školním `xname`
 
 ## Prerekvizita
-- Musíte mít právo na zápis do tohoto repozitáře
-- Právo na zápis Vám přidělí vyučující (hromadně před prvním cvičením)
+- Musíte mít právo na zápis do tohoto repozitáře, právo na zápis Vám přidělí vyučující (hromadně na prvním cvičení)
 - K tomu je potřeba odpověď do vlákna https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1
 
 ## Postup

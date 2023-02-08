@@ -22,7 +22,7 @@
 - asociativní pole (ekvivalent JavaScript object)
 - datum v PHP
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - vytvořte složku `/www/XNAME/cv02`
 - připravte si tam výstup z prvního cvičení (vizitka). Pokud se vám nelibí to, co jste naprogramovali, nebo jste chyběli na prvním cvičení, můžete vycházet z https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/nguv03/cv01
 - vytvořte pomocnou funkci, která spočítá věk z datumu narození

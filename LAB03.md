@@ -15,7 +15,7 @@
 - validace vstupu na serveru
 - odpověď ze serveru
 
-## Bodovaná samostatná práce na cvičení (i doma)
+## Bodovaná samostatná práce
 - Vytvořte formulář pro **registraci hráče** na turnaj v karetní hře.
 - Chceme evidovat následující údaje:
   - Celé jméno,
