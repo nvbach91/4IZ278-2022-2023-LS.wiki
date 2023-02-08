@@ -18,4 +18,5 @@
 - termíny objahob viz InSIS
 
 ## Cvičení
-- viz menu vpravo https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki
+- viz menu vpravo
+
