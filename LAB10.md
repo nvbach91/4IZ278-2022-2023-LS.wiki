@@ -99,6 +99,6 @@ $log->warning('warning');
 - můžete si vypracovat úkoly které jste nestihli minule a odevzdat
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cvxx/
-  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/How-to-submit-assignments-via-Pull-Request)
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)

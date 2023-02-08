@@ -84,7 +84,7 @@
 - SEO URL - url musí být SEO-friendly
 
 ## Způsob odevzdání
-- SP se odevzdává přímo do tohoto repozitáře přes Pull Request stejně jako u domácích úkolů [viz návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/How-to-submit-assignments-via-Pull-Request)
+- SP se odevzdává přímo do tohoto repozitáře přes Pull Request stejně jako u domácích úkolů [viz návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - **Žádný jiný způsob odevzdání prací nebude akceptován**
 
 ## Termín pro odevzdání pilotní verze SP na GitHub

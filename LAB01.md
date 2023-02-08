@@ -4,9 +4,9 @@
 
 ## Náplň cvičení
 - rychlé opakování `HTML + CSS + JS`
-- vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Development-tools)
-- běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Development-tools)
-- rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/eso.vse.cz)
+- vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
+- běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
+- rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-eso.vse.cz)
 - příklad programku v PHP, `phpinfo()`,
 - nahrávání souborů na server `eso.vse.cz`,
 - Syntaxe PHP, errory
@@ -49,5 +49,5 @@
 - Příklad řešení: 
   - https://eso.vse.cz/~nguv03/cv01/
   - https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/nguv03/cv01
-- 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/How-to-submit-assignments-via-Pull-Request)
+- 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor

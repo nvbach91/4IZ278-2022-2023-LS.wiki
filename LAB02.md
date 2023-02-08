@@ -48,5 +48,5 @@
     - https://eso.vse.cz/~nguv03/cv02/
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv02/
-  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/How-to-submit-assignments-via-Pull-Request)
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor
