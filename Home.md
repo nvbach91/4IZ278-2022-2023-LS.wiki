@@ -1,6 +1,7 @@
 # 4IZ278 - Webové aplikace, 2022-2023 LS 
 
 ## Obecné info
+- Před prvním cvičením dostanete od vyučujícího průvodní e-mail s informacemi, jak to všechno nastartovat. Pokud e-mail jste neobdrželi, požádejte vyučujícího, aby Vám jej dodatečně poslal.
 - [Organizační věci](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Organizing-Info)
 
 ## Návody
