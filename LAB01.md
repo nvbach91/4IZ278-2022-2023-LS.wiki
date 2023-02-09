@@ -4,7 +4,7 @@
 
 ## Náplň cvičení
 - rychlé opakování `HTML + CSS + JS`
-- principy webových aplikací
+- principy a architektura webových aplikací
 - vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-eso.vse.cz)
@@ -24,6 +24,10 @@
 - Switch statement
 - Funkce, návratová hodnota, parametry funkce, reference,
 - KONSTANTY
+
+## Zjednodušená architektura webových aplikací
+
+![image](https://user-images.githubusercontent.com/20724910/217835746-b4f856c4-f68d-4bc1-8b15-9c20d953a3e7.png)
 
 
 ## Bodovaná samostatná práce
