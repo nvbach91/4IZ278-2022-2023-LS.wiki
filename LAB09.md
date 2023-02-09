@@ -1,1 +1,1 @@
-LAB 09 was canceled due to Easter holidays
+There's nothing of interest here.
