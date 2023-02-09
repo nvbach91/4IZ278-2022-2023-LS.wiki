@@ -70,8 +70,8 @@
 - Aby si formulář "zapamatoval" vyplněné údaje, do atributů `value` v inputech **vypište tyto údaje do příslušných míst**, pokud byly zadány. Pokud nebyly zadány, vypište **prázdný string**. Zde použijte funkci `isset()` a ternární operátor `$condition ? $valueIfTrue : $valueIfFalse`.
 - Jako bonus si zkuste odeslat jednoduchou zprávu o úpěšnosti na e-mail z formuláře v případě, že prošla všemi validacemi.
 - S těmito údaji se dá dále pracovat, např. ukládat do databáze jako opravdová registrace, ale to si ukážeme příště.
-- Příklad řešení: https://eso.vse.cz/~nguv03/cv03/
+- Příklad řešení: https://esotemp.vse.cz/~nguv03/cv03/
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv03/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv03/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor

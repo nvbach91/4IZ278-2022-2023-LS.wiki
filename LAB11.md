@@ -121,7 +121,7 @@ $> php artisan serve
   - Když uživatel rozklikne jednu GX tak dostane ji včetně seznam SS, které se v ní nachází
   - Pro každou SS evidujte název, vesmírný 3D GPS a obrázek
   - Pro každou GX evidujte název, velikost a obrázek
-- Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na eso.vse.cz a dodat zdrojové kódy na GitHub
+- Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na esotemp.vse.cz a dodat zdrojové kódy na GitHub
 - Práce bude hodnocena 2 body pro všechny účastníky
 - Práci odevzdejte do začátku příštího cvičení
 - Pracujte ve svých složkách

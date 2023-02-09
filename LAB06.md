@@ -183,8 +183,8 @@ SELECT * FROM products;
   - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
   - Tabulka `slides` bude mít sloupce `slide_id`, `img`, `title`.
 - **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje do databáze z konfiguračního souboru
-- Ukázkové řešení: https://eso.vse.cz/~nguv03/cv06/
+- Ukázkové řešení: https://esotemp.vse.cz/~nguv03/cv06/
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv06/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv06/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor

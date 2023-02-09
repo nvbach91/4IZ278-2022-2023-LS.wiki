@@ -4,7 +4,7 @@
 - https://github.com/4iz278/cviceni (04, 05, 06)
 
 ## Náplň cvičení
-- https://eso.vse.cz/~nguv03/cv05/oop/
+- https://esotemp.vse.cz/~nguv03/cv05/oop/
 - OOP **zapouzdření**
 - OOP přetěžování metod
 - OOP konstanty, statické proměnné a statické metody
@@ -70,8 +70,8 @@ DELETE FROM Users WHERE Email = 'nathan@drake.net';
   - pro práci s objednávkami `OrdersDB`.
 - V neposlední řadě otestujte vaše implementace vytvářením instancí a voláním jejich metod.
   - zavoláte třeba `create` a následně ověřte metodou `fetch`
-- ukázka řešení: https://eso.vse.cz/~nguv03/cv05/oop/15-oopdatabase.php
+- ukázka řešení: https://esotemp.vse.cz/~nguv03/cv05/oop/15-oopdatabase.php
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv05/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv05/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor

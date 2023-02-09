@@ -9,7 +9,7 @@ abychom při vývoji nemuseli pokaždé změně v kódu mačkat F5, nastavíme s
     ```php
     <?php require '../hotreloader.php'; ?>
     ``` 
-3. Nezapomeňte tento kousek kódu odstranit před nahráváním na eso.vse.cz nebo vymažte obsah souboru `hotreloader.php` na serveru eso.vse.cz
+3. Nezapomeňte tento kousek kódu odstranit před nahráváním na esotemp.vse.cz nebo vymažte obsah souboru `hotreloader.php` na serveru esotemp.vse.cz
 
 
 

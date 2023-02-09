@@ -75,8 +75,8 @@ $log->warning('warning');
 ### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
 - Otevřete https://developers.facebook.com/ a tam si vytvořte novou aplikaci
 - Přidejte funkcionalitu (Product) Facebook login a přejděte do jeho nastavení
-- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat `code` v URL, pomocí kterého získáte `access_token`. Např. `https://eso.vse.cz/~nguv03/cv10/facebook/fb-login-callback.php`, `https://vcap.me/4IZ278-2022-2023-LS/www/nguv03/cv10/facebook/fb-login-callback.php`
-- Přejděte do `Basic Settings` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `eso.vse.cz`. Pokud budete chtít vyzkoušet na localhostu, doplňte doménu `vcap.me`.
+- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv10/facebook/fb-login-callback.php`, `https://vcap.me/4IZ278-2022-2023-LS/www/nguv03/cv10/facebook/fb-login-callback.php`
+- Přejděte do `Basic Settings` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `esotemp.vse.cz`. Pokud budete chtít vyzkoušet na localhostu, doplňte doménu `vcap.me`.
 - Dále vyberte kategorii, doplňte nějaký odkaz do `Privacy Policy URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci pomocí přepínače nahoře
 - Zde zjistěte hodnoty `app_id` a `app_secret`
 
@@ -91,14 +91,14 @@ $log->warning('warning');
 
 ## That's all folks
 - Ukázkové řešení: 
-  - https://eso.vse.cz/~nguv03/cv10/
-  - https://eso.vse.cz/~nguv03/cv10/facebook/
+  - https://esotemp.vse.cz/~nguv03/cv10/
+  - https://esotemp.vse.cz/~nguv03/cv10/facebook/
 
 
 ## Domácí úkol z dnešního cvičení není
 - můžete si vypracovat úkoly které jste nestihli minule a odevzdat
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cvxx/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cvxx/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)

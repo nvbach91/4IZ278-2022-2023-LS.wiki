@@ -7,9 +7,9 @@
 - principy webových aplikací
 - vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
-- rozchození serveru **`eso.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-eso.vse.cz)
+- rozchození serveru **`esotemp.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz)
 - příklad programku v PHP, `phpinfo()`,
-- nahrávání souborů na server `eso.vse.cz`,
+- nahrávání souborů na server `esotemp.vse.cz`,
 - Syntaxe PHP, errory
 - Komentáře, 
 - Proměnné, 
@@ -47,9 +47,9 @@
   - Zda jste dostupný k pracovním nabídkám
 - **Zparametrizujte svou vizitku podle výše uvedených informací pomocí proměnných v PHP**.
 - Hodnoty těchto proměnných vypište na jejich určené místo v HTML
-- Složku `cv01` nahrajte na server `eso.vse.cz`. Vaše vizitka by pak měla být dostupná na adrese `https://eso.vse.cz/~xname/cv01/`.
+- Složku `cv01` nahrajte na server `esotemp.vse.cz`. Vaše vizitka by pak měla být dostupná na adrese `https://esotemp.vse.cz/~xname/cv01/`.
 - Příklad řešení: 
-  - https://eso.vse.cz/~nguv03/cv01/
+  - https://esotemp.vse.cz/~nguv03/cv01/
   - https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/nguv03/cv01
 - 1 bod dostanete až po nahrání programu na GitHub přes PullRequest a jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor

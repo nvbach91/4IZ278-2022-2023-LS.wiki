@@ -18,7 +18,7 @@
 - manipulace se soubory
 
 Možná stihneme
-- rozchození + průvodce https://eso.vse.cz/phpMyAdmin
+- rozchození + průvodce https://esotemp.vse.cz/phpMyAdmin
 - opakování SQL
 
 
@@ -48,7 +48,7 @@ Možná stihneme
   - zkontrolujte, zda pole neobsahuje e-mail z registrace 
     - pokud to obsahuje, vraťte příslušnou zprávu o selhání
     - pokud to neobsahuje, údaje z formuláře naformátujte jako CSV záznam a připište ho do souboru `users.db` a poté vraťte zprávu o úspěchu
-  - po úspěšné registraci  pošlete uživateli zprávu ohledně úspěšné registrace pomocí funkce `mail()` (pozor: server eso.vse.cz nepustí e-maily ven mimo doménu vse.cz) 
+  - po úspěšné registraci  pošlete uživateli zprávu ohledně úspěšné registrace pomocí funkce `mail()` (pozor: server esotemp.vse.cz nepustí e-maily ven mimo doménu vse.cz) 
   - a poté přesměrujte uživatele na stránku `login.php` s parametrem email
 - Na stránce `login.php` zjistěte parametr email z GET požadavku a vypište jeho hodnotu do inputu pro e-mail, a podle toho zobrazte hlášku o úspěšné registraci
 - Po odeslání přihlašovacího formuláře zvalidujte vstupy a poté zavolejte funkci `authenticate()`, kterou si naimplementujte následovně:
@@ -56,9 +56,9 @@ Možná stihneme
   - pokud to nic nenašlo vypište upozornění o neexistujícím uživateli
   - pokud to uživatele našlo, porovnejte heslo z db a z formuláře a rozhodněte o výsledku přihlášení, tj. v případě úspěchu vypište zelenou hlášku a v opačném případě vypište červenou hlášku
 - Na stránce `/admin/users.php` si znovu načtěte všechny uživatele v souboru `users.db` a pomocí cyklu je všechny vypište do HTML
-- ukázka řešení: https://eso.vse.cz/~nguv03/cv04/
+- ukázka řešení: https://esotemp.vse.cz/~nguv03/cv04/
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://eso.vse.cz/~xname/cv04/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv04/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor
 
