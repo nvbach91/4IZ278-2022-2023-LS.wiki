@@ -14,6 +14,7 @@
 - Slouží jako Q&A s informacemi a dotazy ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání + Google search, případně si zakládejte nový Issue (vlákno).
 
 ## Obsah předmětu + samostudium
+- kromě účasti na cvičeních a vypracování domácích úkolů doporučujeme samostudium zejména způsobem vytváření mini projektů podle tutoriálů na internetu
 - stránky cvičení, které najdete v menu napravo (LAB01, LAB02, ...)
 - https://4iz278.github.io
 - https://4iz278.github.io/prednasky
