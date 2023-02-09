@@ -26,6 +26,7 @@
 - Do `Commit change message` doplňte `XNAME-cv01`
 - Vyberte možnost `Create a new branch for this commit and start a pull request`
 - Do názvu branch napište `XNAME-cv01` viz obrázek
+- Do zprávy napište webový odkaz URL na svoji aplikaci
 
 ![image](https://user-images.githubusercontent.com/44003338/108239926-a6822e00-714a-11eb-9095-127e46f4e47c.png)
 

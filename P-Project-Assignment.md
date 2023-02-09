@@ -3,24 +3,26 @@
 - Maximální počet bodů: 50
 
 ## Podrobný popis návrhu projektu
-- 2 strany návrhu v Markdown (přímo do textu Issue - naučte se psát Markdown [zde](https://www.markdowntutorial.com/))
+- 2 strany návrhu v Markdown (přímo do textu Issue - naučte se psát Markdown [zde](https://www.markdownguide.org/) a [zde](https://www.markdowntutorial.com/))
   - stručný popis aplikace
   - popis funkcionality
   - usecase diagram
-  - wireframe jednotlivých stránek, výčet stránek
+  - wireframe jednotlivých stránek, výčet stránek (název, k čemu slouží)
   - architektura
-    - typ webového serveru
-    - typ rozhraní na back-endu
-    - návrhový vzor
-    - technologie nebo framework na front-endu
+    - webový server (Apache)
+    - back-end (PHP 8.0+)
+    - databáze (MySQL)
+    - návrhový vzor (MVC, atd.)
+    - front-end (jazyky, frameworky, API, atd.)
     - způsob komunikace mezi databází, serverem a klientem
-  - konceptuální návrh databáze - relační schéma databáze: logický + fyzický model databáze v diagramu
-  - procesní diagram, sekvenční diagram, ...
+  - návrh databáze, tj. relační schéma databáze: logický + fyzický model databáze v diagramech
+  - procesní diagram, sekvenční diagram
+  - diagramy kreslete pomocí standardních notací - https://app.diagrams.net/
 - Založte nový Issue do [Issues](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues), název Issue `xname-sp`
 - **deadline pro zaslání návrhu je konec 10. týdne výuky (neděle)**
   - deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně
 
-## Doporučená "komerčnější" témata:
+## Doporučená "komerční" témata:
 - **E-shop** (auta, elektro, výpočetní technika, stavebniny, zahradnictví, knihkupectví, hudebniny, sportovní pomůcky, nábytek, oblečení, ...)
 - **Prodej vstupenek na veřejné události** (koncerty, divadla, semináře, konference, festivaly, zápasy, ...)
 - **Nabídky nemovitostí** (realitní kancelář, pronájmy, ...)
@@ -41,12 +43,12 @@
 - **Monopoly** online
 - ~~**Lodě** online~~ - **toto téma nebude akceptováno**
 
-## Doporučená "techničtější" témata
+## Doporučená "technická" témata
 - **Bezpečnostní analýza** - kryptoanalýza, šifrování, hašhování, bezpečnostní útoky, ...
 - **Dolování znalostí** z dat
 - **Generování a editace životopisů**
 
-## Doporučená "vědečtější" témata:
+## Doporučená "vědecká" témata:
 - **Analýza otevřených propojených dat (Linked Open Data) na sémantickém webu**. Např. data veřejné správy [https://www.hackujstat.cz/](https://www.hackujstat.cz/)
 - **Znalostní báze** založená na otevřených propojených datech, ontologiích, atd.
 - **Analýza virtuálních měn a block chainu**
@@ -55,29 +57,29 @@
 - **Annotace textu s použitím NLP + sémantických technologií**, např. [https://www.dbpedia-spotlight.org/demo/](https://www.dbpedia-spotlight.org/demo/)
 
 ## Požadavky a omezení
-- Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon click and play (např. wordpress, shoptet, wix, shopify, ...)
+- Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon "click and play" (např. wordpress, shoptet, wix, shopify, ...)
 - PHP frameworky jako Laravel a front-endové knihovny jako Bootstrap, jQuery, React, ... lze použít
-- Veškeré funkcionality musí být naimplementovány jeho řešitelem
+- Veškeré funkcionality musí být implementovány jeho řešitelem
 
 ## Doporučení pro samostatnou práci:
 - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu
 - Udělejte rozpad projektu na jednotlivé úlohy a deadliny a pokuste se je dodržet
 - Zaveďte si záznam všech aktivit v projektu
 - Projekt průběžně ukládejte pomocí Gitu
-- Průběžně konzultovat projekt se cvičícím, lze využít možnost komentování v Pull Requestu
+- Průběžně konzultovat projekt se cvičícím, lze využít možnost komentářů v Pull Requestu
 - Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na PHP video tutoriály na YouTube doma a skutečně si to vyzkoušejte na vlastní kůži
 
 ## Základní požadavky pro SP 
 - viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
 
 ## Základní technické a funkční požadavky:
-- Frontend: HTML5, CSS3, JavaScript
-- Jazyk na backendu: PHP 7/8
+- Frontend: HTML, CSS, JavaScript
+- Jazyk na backendu: PHP 8+
 - Databáze: MySQL
 - Backend v PHP musí být napsaný s použitím OOP přístupu, kde to dává smysl, nelze psát všechno jako tzv. [špagetový kód](https://cs.wikipedia.org/wiki/%C5%A0pagetov%C3%BD_k%C3%B3d)
-- Projekt lze koncipovat jako RESTful API + samostatný AJAX frontend
+- Projekt lze koncipovat jako RESTful API + samostatný AJAX front-end
 - Lze používat frameworky, nástroje a knihovny jako Laravel, Netter, CodeIgniter, Symphony, Zend, ... (např. ke tvorbě REST API, routování, ...)
-- Vhodná implementace návrhového vzoru např. MVC
+- Vhodná implementace návrhového vzoru (např. MVC)
 - Implementace uživatelských účtů, autentizace, OAuth
 - CRUD operace (POST, GET, PUT/PATCH, DELETE)
 - Posílání e-mailu
@@ -91,7 +93,7 @@
 - termín do konce semestru, tj. poslední výukový týden
 - pilotní verze musí mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu, např. připojení k DB, založená schémata databáze, OOP třídy pro práci s databází, homepage, ...
 - další verze/úpravy se nahrávají přímo do stávající vytvořená branch Pull Requestu
-- nevytvářejné nové branche na stejnou práci
+- nevytvářejte další git branch na stejnou práci
 
 ## Termín pro odevzdání finální verze SP na GitHub
 - po odevzdání pilotní verze mají studenti čas k doladění projektu až do 48h před začátkem termínu obhajoby
