@@ -24,7 +24,7 @@
 -->
 
 ### Instalace XAMPP pro lokální vývoj
-- https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ (nejnovější verze 7.x.x installer)
+- https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ (nejnovější verze 8.x.x installer)
 ![image](https://user-images.githubusercontent.com/20724910/154073831-1fc93521-9da3-4a9d-962f-a105ce933a80.png)
 - Vytvořte si odkaz na soubor XAMPP Control Panel **`C:\xampp\xampp-control.exe`** a dejte ho na plochu
 - Otevřete XAMPP Control Panel a u **Apache** klikněte na start
@@ -61,7 +61,7 @@
 -->
 
 ### Instalace XAMPP pro lokální vývoj
-- Stáhněte si **XAMPP Portable** [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/) (nejnovější verze 7.x.x)
+- Stáhněte si **XAMPP Portable** [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/) (nejnovější verze 8.x.x)
 ![image](https://user-images.githubusercontent.com/20724910/154073970-a1e14e3a-04c3-413f-ae85-f1a4975cb22a.png)
 - Rozbalte obsah zip souboru do nové složky **`D:\Users\XNAME\Programs\xampp\`**
 - Vytvořte si odkaz na soubor XAMPP Control Panel **`D:\Users\XNAME\Programs\xampp\xampp-control.exe`** a dejte ho na plochu.

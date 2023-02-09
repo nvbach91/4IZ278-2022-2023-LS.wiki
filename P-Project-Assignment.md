@@ -10,7 +10,7 @@
   - wireframe jednotlivých stránek, výčet stránek (název, k čemu slouží)
   - architektura
     - webový server (Apache)
-    - back-end (PHP 8.0+)
+    - back-end (PHP 8+)
     - databáze (MySQL)
     - návrhový vzor (MVC, atd.)
     - front-end (jazyky, frameworky, API, atd.)
