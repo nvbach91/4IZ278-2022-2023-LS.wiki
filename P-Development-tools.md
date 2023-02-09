@@ -3,7 +3,7 @@
 ### Instalace prohlížeče
 - https://www.google.com/chrome/
 
-### Instalace VS Code pro editaci kódu
+### Instalace editoru kódu VS Code
 - https://code.visualstudio.com/download
 
 <!--
@@ -25,12 +25,17 @@
 
 ### Instalace XAMPP pro lokální vývoj
 - https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ (nejnovější verze 8.x.x installer)
-![image](https://user-images.githubusercontent.com/20724910/154073831-1fc93521-9da3-4a9d-962f-a105ce933a80.png)
 - Vytvořte si odkaz na soubor XAMPP Control Panel **`C:\xampp\xampp-control.exe`** a dejte ho na plochu
 - Otevřete XAMPP Control Panel a u **Apache** klikněte na start
 - V Google Chrome zadejte url **`http://localhost`**, měla by se Vám zobrazit domovská stránka XAMPP
 - Otevřete složku **`C:\xampp\htdocs`** a zde smažte vše
 - Vložte sem Váš první **`index.php`** soubor a v Google Chrome dejte F5
+- Obsah tohoto souboru může být:
+```php
+<?php
+echo 'Hello world!';
+
+```
 
 ### Instalace FTP pro nahrávání souborů na server
 - WinSCP (Windows) https://winscp.net/eng/download.php 
@@ -41,7 +46,7 @@
 ### Instalace prohlížeče
 - https://www.google.com/chrome/
 
-### Instalace VS Code pro editaci kódu
+### Instalace editoru kódu VS Code
 - Stáhněte si **VS Code** v zip distribuci (portable) - [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
 - Rozbalte obsah zip souboru do nové složky **`D:\Users\XNAME\Programs\vscode\`**
 - Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\vscode\Code.exe`** a umístěte ho na plochu.
@@ -62,13 +67,18 @@
 
 ### Instalace XAMPP pro lokální vývoj
 - Stáhněte si **XAMPP Portable** [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/) (nejnovější verze 8.x.x)
-![image](https://user-images.githubusercontent.com/20724910/154073970-a1e14e3a-04c3-413f-ae85-f1a4975cb22a.png)
 - Rozbalte obsah zip souboru do nové složky **`D:\Users\XNAME\Programs\xampp\`**
 - Vytvořte si odkaz na soubor XAMPP Control Panel **`D:\Users\XNAME\Programs\xampp\xampp-control.exe`** a dejte ho na plochu.
 - Otevřete XAMPP Control Panel a u **Apache** klikněte na start. Pokud se Vám Apache nespustí, spusťte tento soubor **`D:\Users\XNAME\Programs\xampp\setup_xampp.bat`** a zkuste znova
 - V Google Chrome zadejte url **`http://localhost`**, měla by se Vám zobrazit domovská stránka XAMPP
 - Otevřete složku **`D:\Users\XNAME\Programs\xampp\htdocs`** a zde smažte vše
 - Vložte sem Váš první **`index.php`** soubor a v Google Chrome dejte F5
+- Obsah tohoto souboru může být:
+```php
+<?php
+echo 'Hello world!';
+
+```
 
 
 ### Instalace FTP pro nahrávání souborů na server
