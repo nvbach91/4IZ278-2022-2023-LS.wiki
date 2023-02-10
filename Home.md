@@ -2,6 +2,7 @@
 
 ## Obecné info
 - Před prvním cvičením dostanete od vyučujícího průvodní e-mail s informacemi, jak to všechno nastartovat. Pokud e-mail jste neobdrželi, požádejte vyučujícího, aby Vám jej dodatečně poslal.
+- Nejdůležitější z nich je [získání přístupu](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1) do tohoto GitHub repozitáře, protože bez toho nebudete moci odevzdat úkoly ani semestrální projekt. Proto se tomuto věnujte větší pozornost.
 - [Organizační věci](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Organizing-Info)
 
 ## Návody
