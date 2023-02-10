@@ -35,7 +35,7 @@
 
 ## Prerekvizity předmětu
 - HTML, CSS, JS
-- Základy programování (např. v Javě, C++, JavaScript)
+- Základy programování (např. v Javě, C++, Python, JavaScript)
 
 ## Hodiny cvičení
 | Datum      | Cvičení         |
