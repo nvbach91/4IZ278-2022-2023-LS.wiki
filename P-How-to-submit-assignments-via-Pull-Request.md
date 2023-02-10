@@ -1,11 +1,12 @@
-- Cílem je dostat Vaše práce na master branch
-- V návodu se vyskytují placeholdery:
+## Cíl
+- Jak dostat vaše úkoly na master branch
+- v návodu se vyskytují placeholdery:
   - `USERNAME` nahraďte svým GitHub `username`
   - `XNAME` nahraďte svým školním `xname`
 
 ## Prerekvizita
-- Musíte mít právo na zápis do tohoto repozitáře, právo na zápis Vám přidělí vyučující (hromadně na prvním cvičení)
-- K tomu je potřeba odpověď do vlákna https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1
+- Musíte mít právo na zápis do tohoto repozitáře, právo na zápis Vám přidělí vyučující
+- K tomu je potřeba napsat zprávu do Issue vlákna https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1
 
 ## Postup
 - Vytvořte si složku `www`, v ní složku `XNAME` a v ní složku pro práci, kterou chcete odevzdat, např. `cv01`, `cv02`, `sp` a kódy zde ukládejte
