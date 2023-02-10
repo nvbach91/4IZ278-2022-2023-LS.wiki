@@ -5,6 +5,10 @@
 
 ### Instalace editoru kódu VS Code
 - https://code.visualstudio.com/download
+- v editoru si nainstalujte Plugin [PHP Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)
+
+![image](https://user-images.githubusercontent.com/20724910/218097913-eded14e0-1a2d-4636-a2dc-52e0a111eb67.png)
+
 
 <!--
 ### Instalace Git
@@ -50,6 +54,9 @@ echo 'Hello world!';
 - Stáhněte si **VS Code** v zip distribuci (portable) - [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download).
 - Rozbalte obsah zip souboru do nové složky **`D:\Users\XNAME\Programs\vscode\`**
 - Vytvořte si odkaz na soubor **`D:\Users\XNAME\Programs\vscode\Code.exe`** a umístěte ho na plochu.
+- v editoru si nainstalujte Plugin [PHP Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)
+
+![image](https://user-images.githubusercontent.com/20724910/218097913-eded14e0-1a2d-4636-a2dc-52e0a111eb67.png)
 
 <!---
 ### Integrace Gitu ve VS Code
