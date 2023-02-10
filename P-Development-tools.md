@@ -23,14 +23,14 @@
 1. Ve VS Code si otevřete integrovaný terminál pomocí **Ctrl + `**. Měl by Vám naskočit terminál s barevnými písmeny.
 -->
 
-### Instalace XAMPP pro lokální vývoj
+### Instalace XAMPP (lokální Apache server pro vývoj)
 - https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/ (nejnovější verze 8.x.x installer)
 - Vytvořte si odkaz na soubor XAMPP Control Panel **`C:\xampp\xampp-control.exe`** a dejte ho na plochu
 - Otevřete XAMPP Control Panel a u **Apache** klikněte na start
 - V Google Chrome zadejte url **`http://localhost`**, měla by se Vám zobrazit domovská stránka XAMPP
-- Otevřete složku **`C:\xampp\htdocs`** a zde smažte vše
+- V průzkumníku Windows otevřete složku **`C:\xampp\htdocs`** a zde smažte vše
 - Vložte sem Váš první **`index.php`** soubor a v Google Chrome dejte F5
-- Obsah tohoto souboru může být:
+- Obsah tohoto souboru může být např.:
 ```php
 <?php
 echo 'Hello world!';
