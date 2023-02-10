@@ -3,7 +3,7 @@
 - https://github.com/4iz278/cviceni (01, 02, 03)
 
 ## Nejčastější chyby z CV01
-- nevalidní HTML - veškeré vygenerované HTML musí být validní dle https://validator.w3.org, validátor však nezachytně úplně všechny chyby, používejte také HTML lint, napr. https://marketplace.visualstudio.com/items?itemName=mkaufman.HTMLHint
+- nevalidní HTML - veškeré vygenerované HTML musí být validní dle https://validator.w3.org, validátor však nezachytně úplně všechny chyby, používejte také HTML lint, napr. https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint
 - neformátovaný kód - je velmi důležité dodržet konvence psaní kódu pro snadnou orientaci v kódu
     - nainstalujte si VS Code Plugin PHP Intelephense a kód průběžně naformátujte
     - https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client
@@ -33,10 +33,10 @@
   - `getAge()`
 - pro tuto třídu vytvořte jednu instanci s konkrétními hodnotami
 - ve vizitce, kde se informace vypisují, kód upravte tak, aby vycházely z vámi vytvořené instance
-- =====================================================
+---
 - vytvořte instance třídy `Person` pro další dvě osoby (třeba pro kamaráda, maminku, ježíška, vašeho idola, fiktivní postavy...) a uložte všechny tyto tři instance do jednoho pole
 - použijte inline `foreach` + `endforeach` pro vygenerování vizitek pro všechny vytvořené instance osob
-- =====================================================
+---
 - dále vhodně rozdělte program na více částí, a pak použijte příkazy `include` nebo `require`, kde to dává smysl
   - část, kde definujete třídu `Person` (Person.php)
   - část, kde definujete pomocné funkce (utils.php)
