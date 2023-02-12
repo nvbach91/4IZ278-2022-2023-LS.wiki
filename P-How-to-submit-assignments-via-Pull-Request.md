@@ -1,5 +1,4 @@
-## Cíl
-- Jak dostat vaše úkoly na master branch
+## Cílem je dostat vaše úkoly na master branch
 - v návodu se vyskytují placeholdery:
   - `USERNAME` nahraďte svým GitHub `username`
   - `XNAME` nahraďte svým školním `xname`
