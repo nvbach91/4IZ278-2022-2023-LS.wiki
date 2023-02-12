@@ -1,4 +1,4 @@
-## Cílem je dostat vaše úkoly na master branch
+## Cílem je dostat vaše úkoly na [master branch](https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/)
 - v návodu se vyskytují placeholdery:
   - `USERNAME` nahraďte svým GitHub `username`
   - `XNAME` nahraďte svým školním `xname`
