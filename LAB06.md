@@ -105,7 +105,7 @@ INSERT INTO `cv06_categories` (`category_id`, `name`) VALUES
 - Vytvořte domovskou stránku pro e-shop, kde budou zobrazeny seznam kategorií, produkty a slider pro akční produkty podle dat v databázi.
 
 ## Návod
-- V phpMyAdmin nastavte svou databázi tak, aby měla vždy charset `utf8mb4` a collation `utf8mb4_unicode_ci` pro zajištění správného zobrazení dat.
+- V phpmyadmin nastavte svou databázi tak, aby měla vždy charset `utf8mb4` a collation `utf8mb4_unicode_ci` pro zajištění správného zobrazení dat.
 - Stáhněte si Bootstrap HTML šablonu pro e-shop https://github.com/BlackrockDigital/startbootstrap-shop-homepage
 - Z ní vystřihněte části produkty, kategorie, slider a umístěte je do samostatných souborů, např. ProductDisplay.php, CategoryDisplay.php, SlideDisplay.php.
 - ====================
@@ -169,7 +169,7 @@ $products = $productsDB->fetchAll();
   - Název - `name` (varchar 255),
   - Cena - `price` (double),
   - Obrázek - `img` (text - v podobě URL odkazující na nějaký obrázek na internetu).
-- Vyzkoušejte SQL dotaz `SELECT * FROM products;` v phpMyAdmin.
+- Vyzkoušejte SQL dotaz `SELECT * FROM products;` v phpmyadmin.
 - Naimplementujte třídu `ProductsDB` pro práci s touto tabulkou:
   - V konstruktoru vytvořte novou instanci PDO pro připojení k databázi.
   - Naimplementujte vlastní metodu `fetchAll()` pro načtení všech produktů, která pošle zmíněný SQL dotaz do databáze a vrátí pole všech produktů z tabulky.

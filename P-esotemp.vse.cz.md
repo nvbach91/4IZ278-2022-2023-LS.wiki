@@ -8,4 +8,4 @@
     - Pokud to nejde, může to být tím, že nemáte založený účet, v tom případě požádejte správci o jeho založení https://esotemp.vse.cz/faq/
 2. Zde uvidíte složku **public_html** (symlink na `/home/httpd/html/users/xname/`). Do této složky budete nahrávat veškeré zdrojové kódy, **NIKAM JINAM**.
     - např. jestli v ní máte `cv01/index.php`, tak tato stránka bude dostupná na adrese https://esotemp.vse.cz/~xname/cv01/
-3. Vedle složky **public_html** uvidíte soubor **mysql-heslo.txt**, ve kterém najdete **heslo** do své MySQL databáze a do **http://esotemp.vse.cz/phpmyadmin**
+3. Vedle složky **public_html** uvidíte soubor **mysql-heslo.txt**, ve kterém najdete **heslo** do své MySQL databáze a do phpmyadmin **http://esotemp.vse.cz/myadmin**

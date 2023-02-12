@@ -19,7 +19,7 @@
 ## Bodovaná samostatná práce
 - Vytvořte registrační stránku, kde pro registraci budete vyžadovat pouze email a heslo. Heslo ukládejte do databáze v zahašované podobě.
 - Při ukládání uživatele z registrace defaultně přidejte stupeň oprávnění 1 (běžný uživatel)
-- Zaregistrujte se několik krát a ručně v phpMyAdmin u jednoho z nich změňte stupeň oprávnění (`privilege`) na 2 (manažer) a u jednoho dalšího nastavte hodnotu 3 (administrátor)
+- Zaregistrujte se několik krát a ručně v phpmyadmin u jednoho z nich změňte stupeň oprávnění (`privilege`) na 2 (manažer) a u jednoho dalšího nastavte hodnotu 3 (administrátor)
 - Vytvořte stránku pro přihlášení pomocí emailu a hesla. Po přihlášení přesměrujte uživatele na hlavní stránku.
 - Změňte vaše eshopy stránky (kromě indexu, registrace a loginu) tak, aby povolily přístup jen přihlášeným uživatelům
   - pomocí funkce `header` přesměrujte uživatele na přihlašovací stránku, pokud není přihlášený

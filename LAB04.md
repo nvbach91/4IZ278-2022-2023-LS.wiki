@@ -18,7 +18,7 @@
 - manipulace se soubory
 
 Možná stihneme
-- rozchození + průvodce https://esotemp.vse.cz/phpMyAdmin
+- rozchození + průvodce phpmyadmin - https://esotemp.vse.cz/myadmin
 - opakování SQL
 
 

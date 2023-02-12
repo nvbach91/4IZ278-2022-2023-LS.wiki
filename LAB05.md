@@ -13,7 +13,7 @@
 - OOP **rozhraní**
 - OOP **polymorfismus**
 - OOP magické metody
-- phpMyAdmin
+- phpmyadmin
 - SQL CREATE TABLE
 ```sql
 CREATE TABLE Users (
