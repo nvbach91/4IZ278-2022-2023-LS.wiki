@@ -4,7 +4,7 @@
 
 ## Náplň cvičení
 - opakování `HTML + CSS + JS` viz https://4iz268.github.io
-- principy a architektura webových aplikací
+- princip a architektura webových aplikací
 - vývojové prostředí - IDE ([VS Code](https://code.visualstudio.com/), Atom, Sublime, IntelliJ, NetBeans, ...), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - běhové prostředí [XAMPP](https://www.apachefriends.org/index.html), viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - rozchození serveru **`esotemp.vse.cz`** viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz)
