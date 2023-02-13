@@ -27,7 +27,7 @@
 
 ## Zjednodušená architektura webových aplikací
 
-![image](https://user-images.githubusercontent.com/20724910/217835746-b4f856c4-f68d-4bc1-8b15-9c20d953a3e7.png)
+![image](https://user-images.githubusercontent.com/20724910/218448407-ab152586-78cb-4567-ac74-d8c841c17e27.png)
 
 
 ## Bodovaná samostatná práce
