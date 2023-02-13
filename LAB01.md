@@ -51,7 +51,7 @@
   - Zda jste dostupný k pracovním nabídkám
 - **Zparametrizujte svou vizitku podle výše uvedených informací pomocí proměnných v PHP**.
 - Údaje na vizitce nahraťte těmito hodnotami, vypište hodnoty proměnných na jejich určené místo v HTML pomocí příkazu `echo`.
-- Složku `cv01` nahrajte na server `esotemp.vse.cz`. Vaše vizitka by pak měla být dostupná na adrese `https://esotemp.vse.cz/~xname/cv01/`.
+- Složku `cv01` nahrajte na server `esotemp.vse.cz`, [viz návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz). Vaše vizitka by pak měla být dostupná na adrese `https://esotemp.vse.cz/~xname/cv01/`.
 - Příklad řešení: 
   - https://esotemp.vse.cz/~nguv03/cv01/
   - https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/nguv03/cv01
