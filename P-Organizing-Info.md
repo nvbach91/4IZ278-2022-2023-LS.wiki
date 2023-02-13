@@ -34,8 +34,15 @@
 - 40b (min. 20b) za závěrečný test
 
 ## Prerekvizity předmětu
+> U studentů se předpokládají znalosti frontendových technologií (HTML, CSS a Javascript) na úrovni kurzu 4IZ268
 - HTML, CSS, JS
 - Základy programování (např. v Javě, C++, Python, JavaScript)
+
+## Cíl předmětu
+> Studenti se v předmětu seznámí s architekturou webových aplikací a s technologiemi, které se používají na webovém backendu. Důraz bude kladen na bezpečnost a výkon webových aplikací a možnosti jejich provozování. Cílem cvičení je především praktické zvládnutí technologií, se kterými se posluchači seznámí v přednáškách.
+
+> Po úspěšném absolvování budou studenti schopni navrhnout vhodnou architekturu webové aplikace a realizovat ji způsobem, který obstojí v dnešním internetu plném bezpečnostních hrozeb.
+
 
 ## Hodiny cvičení
 | Datum      | Cvičení         |
