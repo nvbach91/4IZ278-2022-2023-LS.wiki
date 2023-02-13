@@ -2,7 +2,7 @@
 ## Povinná četba (na doma)
 - https://github.com/4iz278/cviceni (01, 02, 03)
 
-## Nejčastější chyby z CV01
+## Nejčastější chyby z LAB01
 - nevalidní HTML - veškeré vygenerované HTML musí být validní dle https://validator.w3.org, validátor však nezachytně úplně všechny chyby, používejte také HTML lint, napr. https://marketplace.visualstudio.com/items?itemName=HTMLHint.vscode-htmlhint
 - neformátovaný kód - je velmi důležité dodržet konvence psaní kódu pro snadnou orientaci v kódu
     - nainstalujte si VS Code Plugin PHP Intelephense a kód průběžně naformátujte
