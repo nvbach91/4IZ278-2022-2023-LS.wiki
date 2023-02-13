@@ -43,6 +43,7 @@
   - část, která slouží jako začátek HTML dokumentu, tj. od `<!DOCTYPE html>` do začátku `<body>`
   - část, která slouží jako konec HTML dokumentu, tj. od `<script></script></body>` do konce
   - a hlavní proměnlivá část `<main></main>`, kde instancujete osoby a vypisujete jejich informace do HTML
+---
 - příklad řešení:
     - https://esotemp.vse.cz/~nguv03/cv02/
 - 1 bod dostanete až po 
