@@ -11,3 +11,6 @@
 3. Vedle složky **public_html** uvidíte soubor **mysql-heslo.txt**, ve kterém najdete **heslo** do své MySQL databáze a do phpmyadmin **http://esotemp.vse.cz/myadmin**
 
 ![image](https://user-images.githubusercontent.com/20724910/218310318-5e830962-1185-4674-a96a-767e91fc1a4b.png)
+
+### Troubleshoot
+- https://esotemp.vse.cz/
