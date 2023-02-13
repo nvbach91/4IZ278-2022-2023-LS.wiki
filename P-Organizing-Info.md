@@ -2,7 +2,7 @@
 - viz InSIS
 
 ## Docházka
-- Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrálku
+- Evidence docházky přes QR kód na začátku cvičení, tam také uvidíte body ze cvičení a za semestrální práci
 - Stav bodů za semestr: https://dev.itake.cz/attendance/#fedcba
 
 ## Ukázkové kódy
