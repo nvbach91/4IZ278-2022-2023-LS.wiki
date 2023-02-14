@@ -45,6 +45,8 @@ echo 'Hello world!';
 - nebo Filezilla (MacOS) https://filezilla-project.org/
 - viz také návod na školní server https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz
 
+---
+
 # Nastavení vývojového prostředí a nástrojů v PC učebnách VŠE
 
 ### Instalace prohlížeče
