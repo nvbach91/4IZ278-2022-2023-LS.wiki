@@ -7,8 +7,7 @@
 - https://code.visualstudio.com/download
 - v editoru si nainstalujte Plugin [PHP Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)
 
-![image](https://user-images.githubusercontent.com/20724910/218097913-eded14e0-1a2d-4636-a2dc-52e0a111eb67.png)
-
+![image](https://user-images.githubusercontent.com/20724910/218848828-49cdbed6-cc7d-48a0-98a4-2ee3c2630124.png)
 
 <!--
 ### Instalace Git
