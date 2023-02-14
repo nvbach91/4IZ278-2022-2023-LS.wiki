@@ -6,7 +6,7 @@
     - User name: **XNAME**
     - Password: **heslo do InSISu**
     - Pokud se Vám to nepodaří, může to být tím, že na serveru eso nemáte založený účet, v tom případě požádejte správce o jeho založení, viz https://esotemp.vse.cz/faq/
-2. Zde uvidíte složku `public_html` (symlink na složku `/home/httpd/html/users/xname/`). Do této složky budete nahrávat veškeré zdrojové kódy. 
+2. Zde uvidíte složku `public_html` (symlink na složku `/home/httpd/html/users/xname/`). Do této složky budete nahrávat své zdrojové kódy. 
     - např. jestli v ní máte `cv01/index.php`, tak tato stránka bude dostupná na adrese https://esotemp.vse.cz/~xname/cv01/
     - Nesmíte své soubory nahrávat mimo této složky `public_html` a také nesmíte manipulovat se soubory a složkami mimo této složky.
 3. Vedle složky **public_html** uvidíte soubor **mysql-heslo.txt**, ve kterém najdete **heslo** do své MySQL databáze a do phpmyadmin **http://esotemp.vse.cz/myadmin**
