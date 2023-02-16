@@ -21,6 +21,7 @@
 - include + require - rozdělení programu do více souborů
 - asociativní pole (ekvivalent JavaScript object)
 - datum v PHP
+- include/require
 
 ## Bodovaná samostatná práce
 - vytvořte složku `/www/XNAME/cv02`
