@@ -128,6 +128,7 @@ $> php artisan serve
   - /models/
   - /resources/views/
   - /routes/
+- [Návod jak nahrát laravel project na server esotemp.vse.cz](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-deploy-Laravel-on-esotemp.vse.cz)
 
 ## It kinda ends here
 ![joke](https://i.imgur.com/Rpi4aoh.jpg)
