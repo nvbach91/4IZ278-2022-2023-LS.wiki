@@ -1,6 +1,4 @@
 # How to deploy a Laravel project on esotemp.vse.cz server
-- https://laravel-news.com/subfolder-install
-- https://github.com/nvbach91/4IZ278-2020-2021-LS/issues/273
 
 In this guide, you will learn how to deploy your Laravel project on esotemp.vse.cz which is an Apache server.
 
@@ -48,7 +46,7 @@ RewriteRule ^ index.php [L]
 
 
 ## Step 4 - Create a public-accessible symlink folder
-- create a new symlink folder `app` - you can name this symlink however you want, depending on how the URL to your application should look like
+- create a new symlink `app` - you can name this symlink however you want, depending on how the URL to your application should look like
 - this symlink should point to the `/my-project/public/` folder
 
 ![image](https://user-images.githubusercontent.com/20724910/220977051-47e87bd9-caa5-44f9-b74b-08196ae425e2.png)
@@ -67,3 +65,7 @@ RewriteRule ^ index.php [L]
 RewriteEngine on
 RewriteRule ^.*$ - [R=403]
 ```
+
+## References
+- https://laravel-news.com/subfolder-install
+- https://github.com/nvbach91/4IZ278-2020-2021-LS/issues/273
