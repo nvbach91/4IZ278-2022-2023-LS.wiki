@@ -17,6 +17,7 @@
 ## .htaccess
 - soubor pro lokalni konfiguraci Apache serveru, případně i PHP
 - konfigurace platí pro aktuální adresář a všechy pod adresáře
+- časté využití pro PHP projekty je např. znepřístupnění zdrojových souborů a konfiguračních souborů projektu tak aby je nešlo zobrazovat pomocí URL, [viz např. zde](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-deploy-Laravel-on-esotemp.vse.cz)
 - příklady: [příklad](https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/nguv03/cv13/htaccess1), [příklad](https://github.com/nvbach91/4IZ278-2022-2023-LS/tree/master/www/nguv03/cv13/htaccess2)
 ```apache
 # allow indexing with +, disallow with -
