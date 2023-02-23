@@ -98,7 +98,7 @@ $log->warning('warning');
 ## Domácí úkol z dnešního cvičení není
 - můžete si vypracovat úkoly které jste nestihli minule a odevzdat
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cvxx/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv11/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
