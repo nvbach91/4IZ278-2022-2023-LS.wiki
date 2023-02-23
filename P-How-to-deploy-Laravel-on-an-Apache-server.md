@@ -17,11 +17,10 @@ This command will download and install a fresh copy of Laravel in a new `my-proj
 ![image](https://user-images.githubusercontent.com/20724910/220964371-65afc299-0da6-44d9-a35f-80315635929f.png)
 
 ## Step 3 - Create the public-accessible app folder with the necessary files
-- create a new folder `/app/`
-- you can name this folder however you want, depending on how the URL to your application should look like
-- inside this folder create the following 3 files (`.htaccess`, `index.php`, and `robot.txt`)
-- then upload this folder to your
-Ato your Apache web root folder
+- create a new folder `app` - you can name this folder however you want, depending on how the URL to your application should look like
+- inside this folder create the following 3 files `.htaccess`, `index.php`, and `robot.txt`
+- then upload this folder to your Apache web root folder (next to the `my-project` folder)
+
 ![image](https://user-images.githubusercontent.com/20724910/220965100-64fe65d9-9b17-42d7-911c-37e3be844f6a.png)
 
 - `/app/.htaccess`
@@ -54,8 +53,8 @@ use Illuminate\Http\Request;
 define('LARAVEL_START', microtime(true));
 
 // Check If The Application Is Under Maintenance
-if (file_exists(__DIR__.'/../storage/framework/maintenance.php')) {
-    require __DIR__.'/../storage/framework/maintenance.php';
+if (file_exists(__DIR__.'/../my-project/storage/framework/maintenance.php')) {
+    require __DIR__.'/../my-project/storage/framework/maintenance.php';
 }
 
 // Register The Auto Loader
@@ -85,7 +84,7 @@ Disallow:
 ## Step 5 - Hide your project folder
 - we do not want to expose the Laravel files and any sensitive information in the `.env` file
 - currently, if anyone goes to `https://esotemp.vse.cz/~xname/my-project/.env` they will be able to view the content of this file, which is obviously dangerous
-- to hide everything inside the `/my-project/` folder, create the following `.htaccess` file and upload it to that folder
+- to hide everything inside the `my-project` folder, create the following `.htaccess` file and upload it to that folder
 
 ```apacheconf
 RewriteEngine on
