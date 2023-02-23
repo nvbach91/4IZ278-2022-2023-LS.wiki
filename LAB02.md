@@ -10,7 +10,7 @@
 - psaní kódu v češtině je neakceptovatelné, vždy používejte anglické pojmy pro názvy proměnných
 
 ## Náplň cvičení
-- hot reload - automatický refresh po uložení zdrojovébo kódu, viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Hot-reload)
+- hot reload - automatický refresh po uložení zdrojovébo kódu, viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/x-Hot-reload)
 - PHP Sandbox https://www.tutorialspoint.com/execute_php_online.php, https://www.runphponline.com/
 - pole, pole polí
 - cykly
