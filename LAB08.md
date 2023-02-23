@@ -1,1 +1,1 @@
-There's nothing of interest here.
+There's nothing of interest here. Please go to the next LAB.

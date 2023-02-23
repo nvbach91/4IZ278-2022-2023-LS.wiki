@@ -1,133 +1,104 @@
-# Cvičení 11 - Such pattern, much intel, wow!
+# Cvičení 11 - What one man can invent, another can discover.
 
 ## Povinná četba (na doma)
-- https://github.com/4iz278/cviceni (12)
+- https://github.com/4iz278/cviceni (08, 09)
 
 ## Náplň cvičení
-- Model (Beginner friendly)
-- View (Beginner friendly)
-- Controller (Beginner friendly)
-- Teamwork
+- víceuživatelský přístup k datům - kdy a jak zamykat modifikace záznamů v DB
+- composer a načtení knihoven
+  - https://getcomposer.org/doc/00-intro.md#installation-windows
+  - https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
+- Facebook OAuth pomocí PHP Graph SDK
+  - https://github.com/facebook/php-graph-sdk
 
-## Model-View-Controller (MVC)
-- Softwarová architektura - Návrhový vzor (Design pattern)
-  - Vzor/Pattern = Osvědčený přístup k řešení problému, vznik z výzkumu
-- Jedním z nejčastěji používaných (je základem populárních knihoven a frameworků)
-- Cílem je separovat funkcionalitu, logiku a UI v aplikacích
-- Snahou je dobře organizovat aplikace (organized programming) pro snadnou týmovou práci
-  - Nejen u MVC, ale i jiných
-- Webové frameworky založené na MVC - i částečně:
-  - Ruby on Rails - složky Models, Views, Controllers
-  - Codeigniter - složky Models, Views, Controllers
-  - Django - nemá striktní složkovou strukturu
-  - Laravel - 
-  - Zend - 
-  - Express - velmi flexibilní
-  - Angular - client framework - View
-  - Vue - client framework - View
-  - React - client framework - View
-- Je vidět, že existuje více způsobů implementace MVC
 
-## Standardní průchod MVC
-![image](https://user-images.githubusercontent.com/20724910/57068627-975e9180-6cd2-11e9-8d1b-afec771b8ff7.png)
+## Bodovaná samostatná práce
+- Naimplementujte oba typy zamykání updatu produktů nebo kategorií dle popisu níže.
+- Naimplementujte přihlášení pomocí Facebook OAuth. Po přihlášení zobrazte v rámci možností základní údaje o uživateli: jméno, email, profilový obrázek, atd.
 
-## Model
-- Mozek aplikace - získává data y DB a manipuluje s nimi
-- Interaguje s jakoukoliv databází pomocí nějakého driveru
-  - Nemusí to být RDB nebo DDB, může to být i jednoduchý soubor
-  - CRUD operace
-- Komunikuje s Controller
-  - Controller si vyžádá data z Model a zaktualizuje View
-- V některých případech může Model přímo aktualizovat View
+## Víceuživatelský přístup k modifikaci dat
+V případě, že systém spravuje více adminů, je potřeba vyřešit situaci, kdy dva nebo více adminů se snaží souběžně upravovat jeden stejný záznam, aby nedošlo ke ztrátě dat / nechtěnému uložení / přepisování dat. Scenario: Admin A otevře editační stránku pro zboží s ID 99, to samé udělá Admin B. Admin A uloží modifikaci. Co se stane u Admina B? Je to problém? Jak to vyřešit?
 
-## View
-- Uživatelské rozhraní, to co uvidí uživatel
-- HTML, CSS, zahrnuje dynamické hodnoty z Modelu
-- Komunikuje s Controller
-- V praxi se používá tzv. template engine - šablonovací pluginy
-  - Blade
-  - Handlerbars
-  - Pug/Jade
-  - EJS
-  - ERB
-  - Hammer
-  - Mustache
-  - Underscore
+#### Optimistic update lock = kdo uloží jako první, je vítěz
+  - zavedeme timestamp (časové razítko) - u každého záznamu budeme evidovat datum a čas poslední změny.
+  - vygenerujeme formulář pro editaci záznamu s tímto timestampem - je lepší ho dát do sessionu, protože pak ten timestamp nikdo nemůže měnit.
+  - pokud se při odesílání formuláře neshodují timestamp z formuláře (sessionu) a aktuální timestamp vedený u záznamu v databázi, tak to znamená, že záznam byl během toho změněn někým jiným a tím pádem jsme při editaci vycházeli z neaktuálních informací, tj. může se stát, že přepisujeme/zneplatníme práci toho rychlejšího admina
+  - to se nesmí stát, v takovém případě, musíme zobrazit nějaké upozornění, aby uživatel o tom věděl.
+  - pokud záznam nebyl změněn v té mezidobě, pokračujeme s editací a uložením záznamu s novým aktuálním timestampem do databáze - tím zamezujeme ukládání jiných souběžných editací, které byly inicializovány před uložením naší editace = kdo uloží jako první, je vítěz
+  - avšak ostatním musíme vhodně zobrazovat upozornění nebo nabídnout jiné možnosti, nesmí tedy dojít k tomu, že uloží, dostane hlášku a ztratí veškerou svou rozdělanou práci
 
-## Controller
-- Přijímá a zpracovává vstupy z View nebo URL
-- Naslouchává tyto data na GET, POST, PUT, DELETE, ... requesty
-- Vkládá data do Model
-- Mění data v Model
-- Získává data z Model, vloží je do View v podobě proměnných
-- Lze poslat stránku bez jakýchkoliv proměnných (statická stránka)
+![image](https://user-images.githubusercontent.com/20724910/55872012-3852a480-5b8c-11e9-890d-f7adeacb6140.png)
 
-## "Pseudocode"
+#### Pessimistic update lock = kdo začne první má dočasnou výhodu, ostatní musí počkat
+  - zavedeme 2 kritéria - u každého záznamu evidujeme timestamp začátku editace a id uživatele, který tento záznam právě edituje (otevřel editační stránku).
+  - při otevření editační stránky pro konkrétní zboží zamkneme záznam přidáním timestampu a id uživatele
+  - nikdo další již tuto editační stránku pro toto zboží nemůže otevřít, dokud je timestamp ještě čerstvý (dejme tomu 5 minut dle časové náročnosti editace) - zde porovnáme timestamp v databázi s aktuálním časem
+  - pokud ale ten stejný uživatel editační stránku otevře znova, tak by to mělo projít - zde kontrolujeme zda id uživatele v databázi není shodný s id aktuálního uživatele v sessionu
+  - pokud editace pokračuje, při ukládání zrušíme zámek nastavením těch dvou hodnot na NULL
+
+
+## Composer tutorial
+- Instalace 
+  - https://getcomposer.org/doc/00-intro.md#installation-windows
+  - https://getcomposer.org/doc/00-intro.md#installation-linux-unix-macos
+- Vytvořte složku a otevřete ji v příkazovém řádku
+- Zadejte `composer init` a vyplňte údaje pro projekt
+- Prohlídněte obsah souboru `composer.json`
+- Najděte n2jakou knihovnu např. `monolog` na portálu https://packagist.org/ a načtěte ji do projektu pomocí příkazu `composer require monolog/monolog`
+- Prohlídněte obsah souboru `composer.json`
+- Načtěte knihovnu monolog do php stránky použijte ji následovně
+
 ```php
-URL: https://example.com/users/profile/1
+<?php 
+// automaticke nacteni trid
+require __DIR__ . '/vendor/autoload.php';
 
-/routes
-    users/profile/:id <- $Users.getProfile(id)
+// nacteni namespace kvuli zkraceni nazvu trid pri pouziti
+use Monolog\Logger;
+use Monolog\Handler\StreamHandler;
 
-/controllers
-    /Users
-        require '../models/UserModel';
-        class Users {
-            function getProfile (id) {
-                $profile = $UserModel.getProfile(id)
-                renderView('../views/users/profile', $profile)
-            }
-        }
+// vytvareni instance
+$log = new Logger('index.php');
 
-/models
-    /UserModel
-        require '../database/pdo';
-        class UserModel {
-            function getProfile(id) {
-                return $pdo.prepare('SELECT * FROM users WHERE id = :id').execute(['id' => id]).fetchAll();
-            }
-        }
+// nastaveni instance
+$log->pushHandler(new StreamHandler('warning.log', Logger::WARNING));
 
-/views
-    /header
-    /footer
-    /users
-        /profile
-            // include '../../header';
-            <h1>${profile.name}</h1>
-            <ul>
-                <li>Email: ${profile.email}</li>
-                <li>Phone: ${profile.phone}</li>
-            </ul>
-            // include '../../footer';
+// pouziti instance
+$log->warning('warning');
+
+?>
 ```
 
-## Návod k rozchození laravel projektu
-- Nainstalujte si laravel framework pomocí composer, vytvořte nový laravel projekt a spusťte ho
-```bash
-$> mkdir cv11
-$> cd cv11
-$> composer create-project laravel/laravel my-project
-$> cd my-project
-$> php artisan serve
-``` 
-- nastavte připojení k lokální databázi `test` (v souboru `.env`) a načtěte všechny záznamy z tabulky `users` a vyrenderujte je na stránku v blade.
+## Facebook OAuth návod
+![image](https://user-images.githubusercontent.com/20724910/55872556-959b2580-5b8d-11e9-92fc-df711d4e5fd9.png)
 
-## Týmová práce na cvičení
-- Studenti se rozdělí do 3 skupin - Model, View, Controller - a vytvoří webovou aplikaci v PHP pro NeoNASA
-  - Aplikace bude umět zobrazovat seznam vesmírných stanic (space station - SS) a galaxií (GX)
-  - Zobrazte i jednotlivé SS a GX podle jejich id z URL parametru
-  - Každá SS patří do nějaké galaxie - je potřeba mít i tabulku galaxií
-  - Když uživatel rozklikne jednu GX tak dostane ji včetně seznam SS, které se v ní nachází
-  - Pro každou SS evidujte název, vesmírný 3D GPS a obrázek
-  - Pro každou GX evidujte název, velikost a obrázek
-- Jeden student bude mít speciální roli Project Manager a bude mít za úkol koordinovat týmy, zkompletovat kód od všech skupin, rozchodit aplikaci na esotemp.vse.cz a dodat zdrojové kódy na GitHub
-- Práce bude hodnocena 2 body pro všechny účastníky
-- Práci odevzdejte do začátku příštího cvičení
-- Pracujte ve svých složkách
-  - /models/
-  - /resources/views/
-  - /routes/
+### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
+- Otevřete https://developers.facebook.com/ a tam si vytvořte novou aplikaci
+- Přidejte funkcionalitu (Product) Facebook login a přejděte do jeho nastavení
+- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`, `https://vcap.me/4IZ278-2022-2023-LS/www/nguv03/cv11/facebook/fb-login-callback.php`
+- Přejděte do `Basic Settings` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `esotemp.vse.cz`. Pokud budete chtít vyzkoušet na localhostu, doplňte doménu `vcap.me`.
+- Dále vyberte kategorii, doplňte nějaký odkaz do `Privacy Policy URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci pomocí přepínače nahoře
+- Zde zjistěte hodnoty `app_id` a `app_secret`
 
-## It kinda ends here
-![joke](https://i.imgur.com/Rpi4aoh.jpg)
+### V PHP
+- Vytvořte soubor `index.php`, kde budete umísťovat tlačítko pro Facebook login
+  - Vytvořte Facebook SDK instanci pomocí `app_id` a `app_secret`, jako graph verzi uveďte `2.10`
+  - Vygenerujte odkaz k Facebook loginu pomocí knihovny `php-graph-sdk`, součástí odkazu je odkaz na `fb-login-callback.php`, viz níže
+- Vytvořte soubor `fb-login-callback.php`, kde budete ziskávat a ukládat vrácený `access_token` do sessionu. Poté přesměrujte uživatele na stránku profilu. Uživatel je přihlášený, je-li Facebook `access_token` uložený v sessionu.
+- Vytvořte soubor `profile.php`, kde budete pomocí uloženého `access_token` volat na Facebook Graph API a zobrazovat vrácené informace v HTML
+
+
+
+## That's all folks
+- Ukázkové řešení: 
+  - https://esotemp.vse.cz/~nguv03/cv11/
+  - https://esotemp.vse.cz/~nguv03/cv11/facebook/
+
+
+## Domácí úkol z dnešního cvičení není
+- můžete si vypracovat úkoly které jste nestihli minule a odevzdat
+- 1 bod dostanete až po 
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cvxx/
+  - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
+
+![joke](https://i.imgflip.com/2y64s3.jpg)
