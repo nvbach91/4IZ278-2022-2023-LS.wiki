@@ -8,22 +8,27 @@ In this guide, you will learn how to deploy your Laravel project on an Apache se
 ```console
 $> composer create-project laravel/laravel my-project
 ```
-This command will download and install a fresh copy of Laravel in a new `my-project` folder within your current directory.
+- This command will download and install a fresh copy of Laravel in a new `my-project` folder within your current directory.
+- Test and develop your project locally at http://localhost:8000
+```console
+$> cd my-project
+$> php artisan serve
+```
 
 ## Step 2 - Upload the entire project to your Apache server
 - upload the Laravel `my-project` folder (including the `vendor` folder) to your Apache web root folder
-- add `+w` permissions for `/my-project/storage/**/*` (or recursively for `/my-project/storage/`)
+- add write `+w` permissions for `/my-project/storage/` and all files and folders inside it (recursively for `/my-project/storage/`)
 
-![image](https://user-images.githubusercontent.com/20724910/220964371-65afc299-0da6-44d9-a35f-80315635929f.png)
+![image](https://user-images.githubusercontent.com/20724910/220967261-098627fb-3297-47d2-9fef-d0dcfb8356ea.png)
 
 ## Step 3 - Create the public-accessible app folder with the necessary files
 - create a new folder `app` - you can name this folder however you want, depending on how the URL to your application should look like
-- inside this folder create the following 3 files `.htaccess`, `index.php`, and `robot.txt`
+- inside this folder create the following 3 files `.htaccess`, `index.php`, and `robots.txt`
 - then upload this folder to your Apache web root folder (next to the `my-project` folder)
 
 ![image](https://user-images.githubusercontent.com/20724910/220965100-64fe65d9-9b17-42d7-911c-37e3be844f6a.png)
 
-- `/app/.htaccess`
+`/app/.htaccess`
 ```apacheconf
 Options -Indexes
 
@@ -44,7 +49,7 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^ index.php [L]
 ```
 
-- `/app/index.php` - if your project folder has a different name, replace the file path with the correct name of your project folder
+`/app/index.php` - if your project folder has a different name, replace the file paths with the correct name of your project folder
 ```php
 <?php
 use Illuminate\Contracts\Http\Kernel;
@@ -72,7 +77,7 @@ $response = tap($kernel->handle(
 $kernel->terminate($request, $response);
 ```
 
-- `/app/robots.txt`
+`/app/robots.txt`
 ```
 User-agent: *
 Disallow:
@@ -86,6 +91,7 @@ Disallow:
 - currently, if anyone goes to `https://esotemp.vse.cz/~xname/my-project/.env` they will be able to view the content of this file, which is obviously dangerous
 - to hide everything inside the `my-project` folder, create the following `.htaccess` file and upload it to that folder
 
+`/my-project/.htaccess`
 ```apacheconf
 RewriteEngine on
 RewriteRule ^.*$ - [R=403]
