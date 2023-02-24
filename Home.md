@@ -6,6 +6,13 @@
 - Nejdůležitější z nich je [získání přístupu](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1) do tohoto GitHub repozitáře, protože bez toho nebudete moci odevzdat úkoly ani semestrální projekt. Proto se tomuto věnujte větší pozornost.
 - [Organizační věci](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Organizing-Info)
 
+## Před prvním cvičením (viz úvodní e-mail)
+- Projít tuto stránku
+- Nainstalovat vývojové nástroje (viz Návody)
+- Zkontrolovat účet na server esotemp.vse.cz a zjistit přístup do MySQL (viz Návody)
+- Založit účet na GitHub a nahlásit svůj GitHub username do [Issues](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/)
+- Za tuto přípravnou aktivitu je 1 bod
+
 ## Návody
 - [Vývojové nástroje - Development tools](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
 - [Server esotemp.vse.cz](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz)
