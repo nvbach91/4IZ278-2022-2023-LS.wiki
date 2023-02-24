@@ -3,7 +3,7 @@
 ## Obecné info
 - Syllabus: U studentů se předpokládají znalosti frontendových technologií (HTML, CSS a Javascript) na úrovni kurzu 4IZ268.
 - Před prvním cvičením dostanete od vyučujícího průvodní e-mail s informacemi, jak se připravit na první hodinu. Pokud e-mail jste neobdrželi, požádejte vyučujícího, aby Vám jej dodatečně poslal.
-- Nejdůležitější z nich je [získání přístupu](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1) do tohoto GitHub repozitáře, protože bez toho nebudete moci odevzdat úkoly ani semestrální projekt. Proto se tomuto věnujte větší pozornost.
+  - Nejdůležitější z nich je [získání přístupu](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues/1) do tohoto GitHub repozitáře, protože bez toho nebudete moci odevzdat úkoly ani semestrální projekt. Proto se tomuto věnujte větší pozornost.
 - [Organizační věci](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Organizing-Info)
 
 ## Před prvním cvičením (viz úvodní e-mail)
