@@ -7,12 +7,12 @@
 - [Organizační věci](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Organizing-Info)
 
 ## Návody
-- [Development tools](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
-- [Návod esotemp.vse.cz](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz)
+- [Vývojové nástroje - Development tools](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-Development-tools)
+- [Server esotemp.vse.cz](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-esotemp.vse.cz)
 - [Nahrávání úkolů na GitHub přes Pull Request](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
+- [Hot reload](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/x-Hot-reload)
 <!---
 - [How to Git the princess](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Git-the-princess)
-- [Hot reload](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/Hot-reload)
 -->
 
 ## Informace k semestrální práci
