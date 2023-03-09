@@ -35,7 +35,7 @@ Možná stihneme
 
 ## Postup
 - Do složky `cv04` si připravte web s registračním formulářem z předchozího cvičení do souboru `registration.php`
-- Vytvořte prázdný textový soubor `users.db`, do kterého budete zapisovat údaje z registrace v podobě CSV s oddělovačem např. tabulátor. U tohoto souboru je potřeba přidat PHP právo na zápis (po nahráváni v WinSCP u tohoto souboru vyberte Properties a zaškrtněte `W` pro `Others`).
+- Vytvořte prázdný textový soubor `users.db`, do kterého budete zapisovat údaje z registrace v podobě [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) s nějakým vhodným oddělovačem např. tabulátor nebo středník. U tohoto souboru je potřeba přidat PHP právo na zápis (po nahráváni v WinSCP u tohoto souboru vyberte Properties a zaškrtněte `W` pro `Others`).
 
 ![image](https://user-images.githubusercontent.com/20724910/110946260-f665a680-833e-11eb-9812-cbbb88e2847f.png)
 
