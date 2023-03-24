@@ -167,10 +167,10 @@ $products = $productsDB->fetchAll();
 - Tuto komponentu zapíchněte zpátky do hlavní HTML stránky pomocí `require`.
 - Otevřete hlavní stránku a ověřte, že komponenta funguje správně.
 - Nyní v rámci této komponenty budeme dotazovat na data produktů z databáze.
-- Vytvořte tabulku `products` a do ní naimportujte všech 7 zmíněných produktů. U každého produktu evidujte 4 informace, tj. bude mít 4 sloupce:
+- Vytvořte tabulku `products` a do ní naimportujte všechny zmíněné produkty. U každého produktu evidujte 4 informace, tj. bude mít 4 sloupce:
   - ID - `product_id` (primární klíč, auto increment),
   - Název - `name` (varchar 255),
-  - Cena - `price` (double),
+  - Cena - `price` (varchar 255),
   - Obrázek - `img` (text - v podobě URL odkazující na nějaký obrázek na internetu).
 - Vyzkoušejte SQL dotaz `SELECT * FROM products;` v phpmyadmin.
 - Naimplementujte třídu `ProductsDB` pro práci s touto tabulkou:
