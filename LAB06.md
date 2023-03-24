@@ -30,31 +30,30 @@
 | 16 | Francine | 80.00 | 24 |
 
 ```sql
-INSERT INTO `cv06_products` (`product_id`, `name`, `price`, `category_id`) VALUES
-(1,'Tommy Atkins', '49.90', 16),
-(2,'Ataulfo', '60.90', 16),
-(3,'Kent', '47.90', 13 ),
-(4,'Haden', '51.90', 14),
-(5,'Keitt', '39.90', 15),
-(6,'Francine', '59.90', 16)
+INSERT INTO `products` (`product_id`, `name`, `price`, `category_id`) VALUES
+(11, 'Lenovo E15 Laptop', '49.90', 21),
+(12, 'Harry Potter',      '60.90', 22),
+(13, 'Moby Dick',         '47.90', 22),
+(14, 'Table and chair',   '51.90', 24),
+(15, 'Adobe Illustrator', '39.90', 23),
+(16, 'Wardrobe',          '59.90', 24)
 ```
 
 - categories (2)
 
 | category_id | name |
 |-|-|
-| 21 | Alphonso |
-| 22 | Chaunsa |
-| 23 | Langra |
-| 24 | Benishan |
+| 21 | Computer |
+| 22 | Book |
+| 23 | Software |
+| 24 | Furniture |
 
 ```sql
-INSERT INTO `cv06_categories` (`category_id`, `name`) VALUES
-(13, 'Laptops'),
-(14, 'Tablets'),
-(15, 'Monitors'),
-(16, 'Gaming computers'),
-(17, 'TestCategory');
+INSERT INTO `categories` (`category_id`, `name`) VALUES
+(21, 'Computer'),
+(22, 'Book'),
+(23, 'Software'),
+(24, 'Furniture'),
 ```
 
 - orders (3)
@@ -70,7 +69,7 @@ INSERT INTO `cv06_categories` (`category_id`, `name`) VALUES
 
 - users (4)
 
-| user_id | privilege | name | email | phone | address |
+| user_id | registration_date | name | email | phone | address |
 |-|-|-|-|-|-|
 | 41 | 2023-03-26 09:10:11 | Bruce Wayne | bw@outlook.com | 123456789 | Woodfield West |
 | 42 | 2023-03-26 15:59:00 | Clark Kent | ck@outlook.com | 987654321 | Rhosddu Road |
@@ -182,9 +181,9 @@ SELECT * FROM products;
 - Tento postup zopakujte pro zbylé dvě komponenty (kategorie a slidy)
   - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
   - Tabulka `slides` bude mít sloupce `slide_id`, `img`, `title`.
-- **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje do databáze z konfiguračního souboru
+- **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje (username a password) do databáze z konfiguračního souboru
 - Ukázkové řešení: https://esotemp.vse.cz/~nguv03/cv06/
 - 1 bod dostanete až po 
   - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv06/
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
-- termín odevzdání do začátku příštího cvičení, ale dá se to stihnout na místě, pokud budete dávat pozor
+- termín odevzdání do začátku příštího cvičení
