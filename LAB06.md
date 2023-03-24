@@ -120,7 +120,7 @@ INSERT INTO `categories` (`category_id`, `name`) VALUES
  * File: ProductDisplay.php
  * + Requires File: ProductsDB.php
  */
-<?php require __DIR__ . '/../db/ProductsDB.php'; ?>
+<?php require_once __DIR__ . '/../db/ProductsDB.php'; ?>
 <?php
 
 // $products = [
@@ -183,8 +183,12 @@ SELECT * FROM products;
 - v této proměnné by mělo být pole se záznamy z vaší tabulky, záznamy vyrendrujte do HTML
 - ====================
 - Tento postup zopakujte pro zbylé dvě komponenty (kategorie a slidy)
-  - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
   - Tabulka `slides` bude mít sloupce `slide_id`, `img`, `title`.
+  - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
+    - z těchto dat o kategoriích vytvořte odkazy, které obsahují URL parametr `category_id` pro zobrazování produktů dané kategorie
+    - např.: `/index.php?category_id=21`
+    - naimplementujte metodu `fetchByCategory($category_id)` ve třídě `ProductsDatabase`
+    - hodnotu $category_id předejte do této metody a tím získáte produkty dané kategorie, pokud URL obsahuje tuto informaci
 - **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje (username a password) do databáze z konfiguračního souboru
 - Ukázkové řešení: https://esotemp.vse.cz/~nguv03/cv06/
 - 1 bod dostanete až po 
