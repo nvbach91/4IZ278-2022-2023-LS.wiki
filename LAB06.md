@@ -14,7 +14,11 @@
 ![image](https://user-images.githubusercontent.com/20724910/112614229-4ce3e200-8e21-11eb-8790-126a37945887.png)
 
 ## Jak nastavit itegritní omezení - reference pomocí cizího klíče
-- https://www.w3schools.com/sql/sql_foreignkey.asp
+- Přes SQL příkaz: https://www.w3schools.com/sql/sql_foreignkey.asp
+- Přes phpmyadmin rozhraní: 
+
+![image](https://user-images.githubusercontent.com/20724910/227535952-21b75471-fab8-4d09-8a5c-36ce5a5729b8.png)
+
 
 ## Příklady dat
 
@@ -22,12 +26,12 @@
 
 | product_id | name | price | category_id |
 |-|-|-|-|
-| 11 | Tommy | 100.00 | 21 |
-| 12 | Kent | 80.00 | 22 |
-| 13 | Ataulfo | 110.00 | 22 |
-| 14 | Haden | 150.00 | 24 |
-| 15 | Keitt | 120.00 | 23 |
-| 16 | Francine | 80.00 | 24 |
+| 11 | Lenovo E15 Laptop | 100.00 | 21 |
+| 12 | Harry Potter | 80.00 | 22 |
+| 13 | Moby Dick | 110.00 | 22 |
+| 14 | Table and chair | 150.00 | 24 |
+| 15 | Adobe Illustrator | 120.00 | 23 |
+| 16 | Wardrobe | 80.00 | 24 |
 
 ```sql
 INSERT INTO `products` (`product_id`, `name`, `price`, `category_id`) VALUES
