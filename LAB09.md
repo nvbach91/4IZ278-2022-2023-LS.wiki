@@ -66,11 +66,11 @@ INSERT INTO cv09_goods (name,description,price) VALUES ("ut, nulla.","a, facilis
 ```
 - V rámci `header.php` vytvořte navigační pruh, kde budou odkazy na Domovskou stránku, Košík, Profil, Login, Logout. Podle stavu přihlášení vhodně zobrazte tyto odkazy. Stav přihlášení zjistíte podle cookie `name` (viz dále)
 - Vytvořte soubor `index.php` kde budete vypisovat seznam zboží se stránkováním. Pro každé zboží použijte [Bootstrap komponentu Card](https://getbootstrap.com/docs/4.0/components/card/)
-  - Stránkování funguje tak, že zjistíte celkový počet záznamů a celočíselně vydělíte počtem položek na jedné stránce. Výsledek dělení je počet stránek pro stránkování. Podle toho vygenerujete odkazy na tyto stránky. Např. počet položek je 10, tak počet stránkování je 4 pokud máte 3 položek na jedné stránce, resp. 3 + 3 + 3 + 1
+  - Stránkování funguje tak, že zjistíte celkový počet záznamů a celočíselně vydělíte počtem položek na jedné stránce. Výsledek dělení je počet stránek pro stránkování. Podle toho vygenerujete odkazy na tyto stránky. Např. počet položek je 10, tak počet stránkování je 4 pokud máte max. 3 položky na jedné stránce, resp. 3 + 3 + 3 + 1
   - Při zpracování stránek použijte parametr `offset`, který odpovídá pozici prvního zboží v celé databázi. Tuto hodnotu použijte pro skládání SQL dotazu. Použijte PDO prepared statement s pojmenovanými parametry.
 ```sql
 
-SELECT * FROM cv09_goods ORDER BY id DESC LIMIT 5 OFFSET 50
+SELECT * FROM cv09_goods ORDER BY good_id DESC LIMIT 5 OFFSET 50
 ```
 - Vytvořte stránku `login.php`, kde bude formulář pro přihlášení. Vstupní parametry zvalidujte a poté nasaďte cookie `name` s dobou vypršení 60 minut. Po přihlášení přesměrujte uživatele na hlavní stránku, kde již bude vidět, že je uživatel přihlášený (to zjistíte podle cookie `name`).
 - Vytvořte soubor `logout.php`, kde zneplatníte cookie `name` tím, že jeho dobu vypršení nastavíte na současný moment. Poté přěsměrujte uživatele na hlavní stránku.
@@ -105,9 +105,9 @@ SELECT * FROM cv09_goods ORDER BY id DESC LIMIT 5 OFFSET 50
 --
 
 CREATE TABLE `cv09_goods` (
-  `id` int(11) NOT NULL,
+  `good_id` int(11) NOT NULL,
   `name` text COLLATE utf8mb4_unicode_ci NOT NULL,
-  `price` double NOT NULL,
+  `price` text COLLATE utf8mb4_unicode_ci NOT NULL,
   `description` text COLLATE utf8mb4_unicode_ci NOT NULL,
   `img` text COLLATE utf8mb4_unicode_ci NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -116,7 +116,7 @@ CREATE TABLE `cv09_goods` (
 -- Dumping data for table `cv09_goods`
 --
 
-INSERT INTO `cv09_goods` (`id`, `name`, `price`, `description`, `img`) VALUES
+INSERT INTO `cv09_goods` (`good_id`, `name`, `price`, `description`, `img`) VALUES
 (1, 'Tommy Atkins', 49.9, 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.', 'https://www.mango.org/wp-content/uploads/2017/11/kent-variety.jpg'),
 (2, 'Ataulfo', 60.9, 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.', 'http://elbefruit.eu/wp-content/uploads/2018/07/tommy-variety-1.jpg'),
 (3, 'Kent', 47.9, 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.', 'https://media.mercola.com/assets/images/foodfacts/mango-nutrition-facts.jpg'),
@@ -156,7 +156,7 @@ INSERT INTO `cv09_goods` (`id`, `name`, `price`, `description`, `img`) VALUES
 -- Indexes for table `cv09_goods`
 --
 ALTER TABLE `cv09_goods`
-  ADD PRIMARY KEY (`id`);
+  ADD PRIMARY KEY (`good_id`);
 
 --
 -- AUTO_INCREMENT for dumped tables
@@ -166,7 +166,7 @@ ALTER TABLE `cv09_goods`
 -- AUTO_INCREMENT for table `cv09_goods`
 --
 ALTER TABLE `cv09_goods`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
+  MODIFY `good_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=31;
 COMMIT;
 ```
 
