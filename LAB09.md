@@ -35,7 +35,7 @@ $statement = $pdo->query($sql);
 ```sql
 CREATE TABLE cv09_goods
 (
-	id          SERIAL PRIMARY KEY,
+	good_id     SERIAL PRIMARY KEY,
 	name        VARCHAR(255),
 	price       VARCHAR(255)
 	description TEXT,
