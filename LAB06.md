@@ -113,7 +113,7 @@ INSERT INTO `categories` (`category_id`, `name`) VALUES
 - Z ní vystřihněte části produkty, kategorie, slider a umístěte je do samostatných souborů, např. ProductDisplay.php, CategoryDisplay.php, SlideDisplay.php.
 - ====================
 - V části produkty zparametrizujte název, cenu a obrázek, tj. nahraďte příslušné placeholdery s PHP bloky kódu.
-- Vytvořte pole obsahující alespoň 7 produktů. Každý produkt obsahuje zmíněné 4 údaje `id`, `name`, `price`, `img`.
+- Vytvořte pole obsahující alespoň 7 produktů. Každý produkt obsahuje zmíněné 4 údaje `product_id`, `name`, `price`, `img`.
 - Naimplementujte HTML komponentu pro zobrazení produktů, tj. pomocí cyklu vypište všechny produkty do HTML šablony.
 ```php
 /**
@@ -124,22 +124,23 @@ INSERT INTO `categories` (`category_id`, `name`) VALUES
 <?php
 
 // $products = [
-//   ['name' => 'Tommy Atkins', 'price' => 49.9, 'img' => 'https://www.mango.org/wp-content/uploads/2017/11/kent-variety.jpg'],
-//   ['name' => 'Ataulfo', 'price' => 60.9, 'img' => 'http://elbefruit.eu/wp-content/uploads/2018/07/tommy-variety-1.jpg'],
-//   ['name' => 'Kent', 'price' => 47.9, 'img' => 'https://media.mercola.com/assets/images/foodfacts/mango-nutrition-facts.jpg'],
-//   ['name' => 'Haden', 'price' => 51.9, 'img' => 'https://images-na.ssl-images-amazon.com/images/I/21jivLJsAeL.jpg'],
-//   ['name' => 'Keitt', 'price' => 39.9, 'img' => 'http://betterhomegardening.com/wp-content/uploads/2015/05/pakistan-Ataulfo-mango.jpg'],
-//   ['name' => 'Francine', 'price' => 59.9, 'img' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStvS-QHWIlsLILy-fIIGXcxlb2jUIrXNDjKXs4eLbSJt4gJKLu'],
+//   ['name' => 'Tommy Atkins', 'price' => '49.90', 'img' => 'https://www.mango.org/wp-content/uploads/2017/11/kent-variety.jpg'],
+//   ['name' => 'Ataulfo',      'price' => '60.90', 'img' => 'http://elbefruit.eu/wp-content/uploads/2018/07/tommy-variety-1.jpg'],
+//   ['name' => 'Kent',         'price' => '47.90', 'img' => 'https://media.mercola.com/assets/images/foodfacts/mango-nutrition-facts.jpg'],
+//   ['name' => 'Haden',        'price' => '51.90', 'img' => 'https://images-na.ssl-images-amazon.com/images/I/21jivLJsAeL.jpg'],
+//   ['name' => 'Keitt',        'price' => '39.90', 'img' => 'http://betterhomegardening.com/wp-content/uploads/2015/05/pakistan-Ataulfo-mango.jpg'],
+//   ['name' => 'Francine',     'price' => '59.90', 'img' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStvS-QHWIlsLILy-fIIGXcxlb2jUIrXNDjKXs4eLbSJt4gJKLu'],
 // ];
 
 // INSERT INTO `products` (`name`, `price`, `img`) VALUES
-// ('Tommy Atkins', '40', 'https://www.mango.org/wp-content/uploads/2017/11/kent-variety.jpg'),
-// ('Ataulfo', '61', 'http://elbefruit.eu/wp-content/uploads/2018/07/tommy-variety-1.jpg'),
-// ('Kent', '48', 'https://media.mercola.com/assets/images/foodfacts/mango-nutrition-facts.jpg'),
-// ('Haden', '52', 'https://images-na.ssl-images-amazon.com/images/I/21jivLJsAeL.jpg'),
-// ('Keitt', '40', 'http://betterhomegardening.com/wp-content/uploads/2015/05/pakistan-Ataulfo-mango.jpg'),
-// ('Francine', '60', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStvS-QHWIlsLILy-fIIGXcxlb2jUIrXNDjKXs4eLbSJt4gJKLu');
+// ('Tommy Atkins', '40.90', 'https://www.mango.org/wp-content/uploads/2017/11/kent-variety.jpg'),
+// ('Ataulfo',      '61.90', 'http://elbefruit.eu/wp-content/uploads/2018/07/tommy-variety-1.jpg'),
+// ('Kent',         '48.90', 'https://media.mercola.com/assets/images/foodfacts/mango-nutrition-facts.jpg'),
+// ('Haden',        '52.90', 'https://images-na.ssl-images-amazon.com/images/I/21jivLJsAeL.jpg'),
+// ('Keitt',        '40.90', 'http://betterhomegardening.com/wp-content/uploads/2015/05/pakistan-Ataulfo-mango.jpg'),
+// ('Francine',     '60.90', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStvS-QHWIlsLILy-fIIGXcxlb2jUIrXNDjKXs4eLbSJt4gJKLu');
 
+// třída ProductsDB je definována v souboru ProductsDB.php
 $productsDB = new ProductsDB();
 // custom metoda fetchAll pošle SQL dotaz do databáze a vrátí všechny produkty z databáze
 $products = $productsDB->fetchAll();
@@ -150,9 +151,13 @@ $products = $productsDB->fetchAll();
   <?php foreach($products as $product): ?>
   <div class="col-lg-4 col-md-6 mb-4">
     <div class="card h-100 product">
-      <a href="#"><img class="card-img-top product-image" src="<?php echo $product['img']; ?>" alt="mango-product-image"></a>
+      <a href="#">
+        <img class="card-img-top product-image" src="<?php echo $product['img']; ?>" alt="mango-product-image">
+      </a>
       <div class="card-body">
-        <h4 class="card-title"><a href="#"><?php echo $product['name']; ?></a></h4>
+        <h4 class="card-title">
+          <a href="#"><?php echo $product['name']; ?></a>
+        </h4>
         <h5><?php echo number_format($product['price'], 2), ' ', GLOBAL_CURRENCY; ?></h5>
         <p class="card-text">...</p>
       </div>
@@ -167,11 +172,11 @@ $products = $productsDB->fetchAll();
 - Tuto komponentu zapíchněte zpátky do hlavní HTML stránky pomocí `require`.
 - Otevřete hlavní stránku a ověřte, že komponenta funguje správně.
 - Nyní v rámci této komponenty budeme dotazovat na data produktů z databáze.
-- Vytvořte tabulku `products` a do ní naimportujte všechny zmíněné produkty. U každého produktu evidujte 4 informace, tj. bude mít 4 sloupce:
+- Vytvořte tabulku `cv06_products` a do ní naimportujte všechny zmíněné produkty. U každého produktu evidujte 4 informace, tj. bude mít 4 sloupce:
   - ID - `product_id` (primární klíč, auto increment),
   - Název - `name` (varchar 255),
   - Cena - `price` (varchar 255),
-  - Obrázek - `img` (text - v podobě URL odkazující na nějaký obrázek na internetu).
+  - Obrázek - `img` (text - bude to URL odkazující na nějaký obrázek na internetu).
 - Vyzkoušejte SQL dotaz `SELECT * FROM products;` v phpmyadmin.
 - Naimplementujte třídu `ProductsDB` pro práci s touto tabulkou:
   - V konstruktoru vytvořte novou instanci PDO pro připojení k databázi.
@@ -183,12 +188,13 @@ SELECT * FROM products;
 - v této proměnné by mělo být pole se záznamy z vaší tabulky, záznamy vyrendrujte do HTML
 - ====================
 - Tento postup zopakujte pro zbylé dvě komponenty (kategorie a slidy)
-  - Tabulka `slides` bude mít sloupce `slide_id`, `img`, `title`.
-  - Tabulka `categories` bude mít sloupce `category_id`, `number`, `name`.
-    - z těchto dat o kategoriích vytvořte odkazy, které obsahují URL parametr `category_id` pro zobrazování produktů dané kategorie
+  - Tabulka `cv06_slides` bude mít sloupce `slide_id`, `img`, `title`.
+  - Tabulka `cv06_categories` bude mít sloupce `category_id`, `number`, `name`.
+    - z těchto dat o kategoriích vyrendrujte odkazy `<a href="...">`, které obsahují URL parametr `category_id` pro zobrazování produktů dané kategorie
     - např.: `/index.php?category_id=21`
-    - naimplementujte metodu `fetchByCategory($category_id)` ve třídě `ProductsDatabase`
-    - hodnotu $category_id předejte do této metody a tím získáte produkty dané kategorie, pokud URL obsahuje tuto informaci
+    - naimplementujte metodu `fetchByCategory($category_id)` ve třídě `ProductsDB`
+    - hodnotu `$category_id` předejte do této metody a jejím zavoláním získáte produkty dané kategorie, pokud URL obsahuje tuto informaci
+- ====================
 - **POZOR!** před nahráváním na GitHub nezapomeňte odstranit přístupové údaje (username a password) do databáze z konfiguračního souboru
 - Ukázkové řešení: https://esotemp.vse.cz/~nguv03/cv06/
 - 1 bod dostanete až po 
