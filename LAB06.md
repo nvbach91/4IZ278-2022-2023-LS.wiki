@@ -57,7 +57,7 @@ INSERT INTO `categories` (`category_id`, `name`) VALUES
 (21, 'Computer'),
 (22, 'Book'),
 (23, 'Software'),
-(24, 'Furniture'),
+(24, 'Furniture')
 ```
 
 - orders (3)
