@@ -74,16 +74,16 @@ SELECT * FROM cv09_goods ORDER BY id DESC LIMIT 5 OFFSET 50
 ```
 - Vytvořte stránku `login.php`, kde bude formulář pro přihlášení. Vstupní parametry zvalidujte a poté nasaďte cookie `name` s dobou vypršení 60 minut. Po přihlášení přesměrujte uživatele na hlavní stránku, kde již bude vidět, že je uživatel přihlášený (to zjistíte podle cookie `name`).
 - Vytvořte soubor `logout.php`, kde zneplatníte cookie `name` tím, že jeho dobu vypršení nastavíte na současný moment. Poté přěsměrujte uživatele na hlavní stránku.
-- V souboru `index.php` u generování zboží přidejte link na soubor `buy.php` s parametrem `id` zboží.
-- Vytvořte soubor `buy.php`, kde nastartujete `session`. Zjistěte hodnotu `id` zboží a zkontrolujte v databázi, zda toto zboží existuje. Pokud ano uložte ho do košík `cart` v rámci proměnné `$_SESSION`, jinak vypište error. Poté přesměrujte uživatele na stránku `cart.php`
-- Vytvořte stránku `cart.php`, kde si přečtěte všechny `id` zboží a podle nich načtěte záznamy zboží z databáze a vypište je do košíku.
-- V rámci každého zboží v košíku umístěte odkaz na soubor `remove-item.php` s parametrem `id` zboží.
-- Vytvořte soubor `remove-item.php`, kde odstraníte předanou hodnotu `id` z proměnné `$_SESSION` a přesměrujte uživatele zpět na stránku `cart.php`
+- V souboru `index.php` u generování zboží přidejte link na soubor `buy.php` s parametrem `good_id` zboží.
+- Vytvořte soubor `buy.php`, kde nastartujete `session`. Zjistěte hodnotu `good_id` zboží a zkontrolujte v databázi, zda toto zboží existuje. Pokud ano uložte ho do košík `cart` v rámci proměnné `$_SESSION`, jinak vypište error. Poté přesměrujte uživatele na stránku `cart.php`
+- Vytvořte stránku `cart.php`, kde si přečtěte všechny `good_id` zboží a podle nich načtěte záznamy zboží z databáze a vypište je do košíku.
+- V rámci každého zboží v košíku umístěte odkaz na soubor `remove-item.php` s parametrem `good_id` zboží.
+- Vytvořte soubor `remove-item.php`, kde odstraníte předanou hodnotu `good_id` z proměnné `$_SESSION` a přesměrujte uživatele zpět na stránku `cart.php`
 
 - Vytvořte soubor `create-item.php`, kde bude formulář na vytváření nového zboží do katalogu. Po odeslání formuláře zpracujte vstupní data a uložte nový zbožní záznam do databáze pomocí SQL příkazu `INSERT`. Na hlavní stránce umístěte jeden odkaz na tuto stránku.
 
-- Vytvořte soubor `edit-item.php`, kde bude formulář na editace existujícího zboží v katalogu. Zde si načtěte zboží podle `id` do formuláře. Po editaci a odeslání formuláře zpracujte vstupní data a uložte záznam do databáze pomocí SQL příkazu `UPDATE` a přesměrujte uživatele zpět na tuto stránku s hláškou o úspěšnosti editace.
-- Vytvořte soubor `delete-item.php`, kde budete odebírat zboží z katalogu podle `id`. Použijte SQL příkaz `DELETE` a přesměrujte uživatele zpět na hlavní stránku.
+- Vytvořte soubor `edit-item.php`, kde bude formulář na editace existujícího zboží v katalogu. Zde si načtěte zboží podle `good_id` do formuláře. Po editaci a odeslání formuláře zpracujte vstupní data a uložte záznam do databáze pomocí SQL příkazu `UPDATE` a přesměrujte uživatele zpět na tuto stránku s hláškou o úspěšnosti editace.
+- Vytvořte soubor `delete-item.php`, kde budete odebírat zboží z katalogu podle `good_id`. Použijte SQL příkaz `DELETE` a přesměrujte uživatele zpět na hlavní stránku.
 - Vytvořte příslušné odkazy na tyto dvě stránky u jednotlivých produktů na hlavní stránce.
 
 ## That's all folks
