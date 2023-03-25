@@ -93,7 +93,7 @@ SELECT * FROM cv09_goods ORDER BY good_id DESC LIMIT 5 OFFSET 50
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 - termín odevzdání do začátku příštího cvičení
 
-```
+```sql
 --
 -- Database: `nguv03`
 --
