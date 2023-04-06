@@ -75,10 +75,10 @@ $log->warning('warning');
 ### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
 - Otevřete https://developers.facebook.com/ a tam si vytvořte novou aplikaci
 - Přidejte funkcionalitu (Product) Facebook login a přejděte do jeho nastavení
-- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`, `https://vcap.me/4IZ278-2022-2023-LS/www/nguv03/cv11/facebook/fb-login-callback.php`
-- Přejděte do `Basic Settings` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `esotemp.vse.cz`. Pokud budete chtít vyzkoušet na localhostu, doplňte doménu `vcap.me`.
-- Dále vyberte kategorii, doplňte nějaký odkaz do `Privacy Policy URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci pomocí přepínače nahoře
-- Zde zjistěte hodnoty `app_id` a `app_secret`
+- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat parametr `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`
+- Přejděte do `Settings > Basic` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `esotemp.vse.cz`.
+- Dále vyberte kategorii, vzplňte Contact e-mail, odkaz do `Terms of service URL`, `Privacy Policy URL`, `User data deletion URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci do módu `Live` pomocí přepínače nahoře
+- Zde také zjistíte hodnoty `app_id` a `app_secret` pro svůj skript
 
 ### V PHP
 - Vytvořte soubor `index.php`, kde budete umísťovat tlačítko pro Facebook login
@@ -90,15 +90,15 @@ $log->warning('warning');
 
 
 ## That's all folks
+
+
+## Domácí úkol
+- dodělat dnešní úlohy
 - Ukázkové řešení: 
   - https://esotemp.vse.cz/~nguv03/cv11/
   - https://esotemp.vse.cz/~nguv03/cv11/facebook/
-
-
-## Domácí úkol z dnešního cvičení není
-- můžete si vypracovat úkoly které jste nestihli minule a odevzdat
 - 1 bod dostanete až po 
-  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv11/
+  - nahrání programu na GitHub přes PullRequest včetně odkazu https://esotemp.vse.cz/~xname/cv11/, https://esotemp.vse.cz/~xname/cv11/facebook
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
