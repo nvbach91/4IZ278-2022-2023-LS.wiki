@@ -113,6 +113,10 @@ $> php artisan serve
 ``` 
 - nastavte připojení k lokální databázi `test` (v souboru `.env`) a načtěte všechny záznamy z tabulky `users` a vyrenderujte je na stránku v blade.
 
+## Jak nasadit projekt na server esotemp.vse.cz
+- https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-deploy-Laravel-on-esotemp.vse.cz
+
+
 ## Týmová práce na cvičení
 - Studenti se rozdělí do 3 skupin - Model, View, Controller - a vytvoří webovou aplikaci v PHP pro NeoNASA
   - Aplikace bude umět zobrazovat seznam vesmírných stanic (space station - SS) a galaxií (GX)
