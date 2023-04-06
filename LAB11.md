@@ -74,10 +74,10 @@ $log->warning('warning');
 
 ### Nastavení na straně Facebooku + jak získat `app_id` a `app_secret`
 - Otevřete https://developers.facebook.com/ a tam si vytvořte novou aplikaci
-- Přidejte funkcionalitu (Product) Facebook login a přejděte do jeho nastavení
-- Do pole **Valid OAuth Redirect URIs** doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat parametr `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`
+- Přidejte k aplikaci funkcionalitu (Product) `Facebook login` a přejděte do jejího nastavení
+- Do pole `Valid OAuth Redirect URIs` doplňte redirect URL do vaší aplikace. Musí to být cesta k `.php` skriptu, kde budete očekávat parametr `code` v URL, pomocí kterého získáte `access_token`. Např. `https://esotemp.vse.cz/~nguv03/cv11/facebook/fb-login-callback.php`
 - Přejděte do `Settings > Basic` a tam doplňte do pole `App Domains` název domény, ze které budete tuto aplikaci volat, tedy `esotemp.vse.cz`.
-- Dále vyberte kategorii, vzplňte Contact e-mail, odkaz do `Terms of service URL`, `Privacy Policy URL`, `User data deletion URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci do módu `Live` pomocí přepínače nahoře
+- Dále vyberte `Kategorii`, vyplňte `Contact e-mail`, odkaz do `Terms of service URL`, `Privacy Policy URL`, `User data deletion URL`, a nahrajte ikonu do `App Icon` a poté zapněte aplikaci do módu `Live` pomocí přepínače nahoře
 - Zde také zjistíte hodnoty `app_id` a `app_secret` pro svůj skript
 
 ### V PHP
