@@ -59,15 +59,15 @@
 ## Požadavky a omezení
 - Semestrálka musí být vypracována bez jakýchkoliv funkčních šablon "click and play" (např. wordpress, shoptet, wix, shopify, ...)
 - PHP frameworky jako Laravel a front-endové knihovny jako Bootstrap, jQuery, React, ... lze použít
-- Veškeré funkcionality musí být implementovány jeho řešitelem
+- Veškeré funkcionality musí být implementovány řešitelem
 
 ## Doporučení pro samostatnou práci:
 - Nadefinujte si seznam funkčních požadavků a celkovou architekturu projektu
 - Udělejte rozpad projektu na jednotlivé úlohy a deadliny a pokuste se je dodržet
 - Zaveďte si záznam všech aktivit v projektu
-- Projekt průběžně ukládejte pomocí Gitu
+- Projekt průběžně ukládejte a verzujte pomocí Gitu (commit do Pull Requestu)
 - Průběžně konzultovat projekt se cvičícím, lze využít možnost komentářů v Pull Requestu
-- Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na PHP video tutoriály na YouTube doma a skutečně si to vyzkoušejte na vlastní kůži
+- Pokud nebudete chtít/stíhat chodit na cvika, podívejte se na PHP video tutoriály (např. YouTube) doma a skutečně si daná témata vyzkoušejte na vlastní kůži
 
 ## Základní požadavky pro SP 
 - viz stránky předmětu: [http://4iz278.github.io/zakonceni/aplikace/](http://4iz278.github.io/zakonceni/aplikace/)
@@ -78,12 +78,13 @@
 - Databáze: MySQL
 - Backend v PHP musí být napsaný s použitím OOP přístupu, kde to dává smysl, nelze psát všechno jako tzv. [špagetový kód](https://cs.wikipedia.org/wiki/%C5%A0pagetov%C3%BD_k%C3%B3d)
 - Projekt lze koncipovat jako RESTful API + samostatný AJAX front-end
-- Lze používat frameworky, nástroje a knihovny jako Laravel, Netter, CodeIgniter, Symphony, Zend, ... (např. ke tvorbě REST API, routování, ...)
+- Lze používat frameworky, nástroje a knihovny jako Laravel, Nette, CodeIgniter, Symphony, Zend, ... (např. ke tvorbě REST API, routování, MVC, ...)
 - Vhodná implementace návrhového vzoru (např. MVC)
 - Implementace uživatelských účtů, autentizace, OAuth
 - CRUD operace (POST, GET, PUT/PATCH, DELETE)
 - Posílání e-mailu
-- SEO URL - url musí být SEO-friendly
+- SEO URL (url musí být SEO-friendly)
+- Zabezpečení aplikace (.htaccess, SQL injection, CSRF, XSS, user permission, user privileges, Optimistic/Pessimistic concurency control, ...)
 
 ## Způsob odevzdání
 - SP se odevzdává přímo do tohoto repozitáře přes Pull Request stejně jako u domácích úkolů [viz návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
@@ -93,10 +94,10 @@
 - termín do konce semestru, tj. poslední výukový týden
 - pilotní verze musí mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu, např. připojení k DB, založená schémata databáze, OOP třídy pro práci s databází, homepage, ...
 - další verze/úpravy se nahrávají přímo do stávající vytvořená branch Pull Requestu
-- nevytvářejte další git branch na stejnou práci
+- nevytvářejte další branch na stejnou práci
 
 ## Termín pro odevzdání finální verze SP na GitHub
 - po odevzdání pilotní verze mají studenti čas k doladění projektu až do 48h před začátkem termínu obhajoby
-- hotový projekt musíte odevzdat k vyhodnocení alespoň 48h před zahájením obhajoby
+- hotový projekt musíte odevzdat k revizi alespoň 48h před zahájením obhajoby
 
 > Pozn. Obhajoby projektů proběhnou ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlášejí skze studijní informační systém. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě, že se bude jednat o kvalitní projekt.
