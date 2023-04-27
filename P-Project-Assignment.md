@@ -17,7 +17,7 @@
     - způsob komunikace mezi databází, serverem a klientem
   - návrh databáze, tj. relační schéma databáze: logický + fyzický model databáze v diagramech
   - procesní diagram, sekvenční diagram
-  - diagramy kreslete pomocí standardních notací - https://app.diagrams.net/
+  - diagramy kreslete pomocí standardních notací - https://app.diagrams.net/, https://dbdiagram.io/
 - Založte nový Issue do [Issues](https://github.com/nvbach91/4IZ278-2022-2023-LS/issues), název Issue `xname-sp`
 - **deadline pro zaslání návrhu je konec 10. týdne výuky (neděle)**
   - deadline znamená, že pokud to nestihnete, rovnou dostanete známku nedostatečně
