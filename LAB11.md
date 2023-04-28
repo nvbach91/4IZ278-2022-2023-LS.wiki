@@ -55,6 +55,7 @@ V případě, že systém spravuje více adminů, je potřeba vyřešit situaci,
 require __DIR__ . '/vendor/autoload.php';
 
 // nacteni namespace kvuli zkraceni nazvu trid pri pouziti
+use Monolog\Level;
 use Monolog\Logger;
 use Monolog\Handler\StreamHandler;
 
@@ -62,7 +63,7 @@ use Monolog\Handler\StreamHandler;
 $log = new Logger('index.php');
 
 // nastaveni instance
-$log->pushHandler(new StreamHandler('warning.log', Logger::WARNING));
+$log->pushHandler(new StreamHandler('warning.log', Level::Warning));
 
 // pouziti instance
 $log->warning('warning');
