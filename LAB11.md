@@ -105,6 +105,3 @@ $log->warning('warning');
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
 
-
-
-https://gist.github.com/nvbach91/55cc3ee37922ffe661c52508246b031f
