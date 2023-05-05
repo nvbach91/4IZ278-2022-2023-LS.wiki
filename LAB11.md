@@ -104,3 +104,8 @@ $log->warning('warning');
   - jeho schválení viz [návod](https://github.com/nvbach91/4IZ278-2022-2023-LS/wiki/P-How-to-submit-assignments-via-Pull-Request)
 
 ![joke](https://i.imgflip.com/2y64s3.jpg)
+
+
+
+
+-- https://gist.github.com/nvbach91/4e0371de40d31488e609ff0951ca4739
