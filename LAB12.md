@@ -132,6 +132,7 @@ $> php artisan serve
   - Skupina Model = název PR: neo-nasa-model
   - Skupina View = název PR: neo-nasa-view
   - Skupina Controller = název PR: neo-nasa-controller
+  - v Pull Request napište všechny xname členů v týmu
 - Pracujte ve svých složkách
   - /models/
   - /resources/views/
