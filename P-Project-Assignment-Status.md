@@ -17,13 +17,13 @@ Assignment proposal submission status
 | chet01 | OK  | OK  | tatv00 | OK  | OK  |
 | iblt00 | N/A | N/A | tolo00 | OK  | OK  |
 | korn03 | OK  | OK  | topa00 | OK  | OK  |
-| kusm02 | OK  | N/A | trad10 | OK  | OK  |
+| kusm02 | OK  | OK  | trad10 | OK  | OK  |
 | kuza13 | OK  | OK  | trep01 | OK  | OK  |
-| lasj06 | N/A | N/A | tynk00 | OK  | OK  |
-| mikd08 | OK  | N/A | vanm34 | OK  | OK  |
+| lasj06 | OK  | OK  | tynk00 | OK  | OK  |
+| mikd08 | OK  | OK  | vanm34 | OK  | OK  |
 | mudp01 | OK  | OK  | vejm04 | OK  | OK  |
-| pank09 | OK  | OK  | vikd00 | OK  | N/A |
-| shpd00 | OK  | OK  | waid00 | OK  | N/A |
+| pank09 | OK  | OK  | vikd00 | OK  | OK |
+| shpd00 | OK  | OK  | waid00 | OK  | OK  |
 | sotv02 | OK  | N/A |        |     |     |
 | staj20 | OK  | OK  |        |     |     |
 | sucl03 | OK  | OK  |        |     |     |
